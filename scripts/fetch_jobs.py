@@ -303,8 +303,10 @@ def best_apply(j):
     opts.append({"publisher": j.get("job_publisher"), "apply_link": j.get("job_apply_link"),
                  "is_direct": j.get("job_apply_is_direct")})
     good = [o for o in opts if o.get("apply_link") and not JUNK_PUBLISHERS.search(o.get("publisher") or "")]
-    if not good:
-        return None, None
+    if not good:  # only on repost sites: keep it, just use the link we have
+        good = [o for o in opts if o.get("apply_link")]
+        if not good:
+            return None, None
     big = re.compile(r"linkedin|indeed|ziprecruiter|glassdoor", re.I)
     good.sort(key=lambda o: (big.search(o.get("publisher") or "") is not None, not o.get("is_direct")))
     return good[0].get("publisher") or "Web", good[0]["apply_link"]
