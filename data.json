@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:44+00:00",
+ "updated": "2026-12-17T00:46+00:00",
  "postings": [
   {
    "id": "ab-writer-c7d46df9-2186-4f5b-9bd1-f538a7517542",
@@ -862,26 +862,6 @@
    "new": false
   },
   {
-   "id": "gh-okta-8488176",
-   "company": "Okta",
-   "status": "",
-   "title": "Strategic Account Executive",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176",
-   "category": "Enterprise AE",
-   "location": "Massachusetts Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-12-16",
-   "age_days": 0,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
    "id": "gh-okta-8496426",
    "company": "Okta",
    "status": "",
@@ -894,6 +874,26 @@
    "office": "Remote",
    "office_quote": "",
    "pay": "$320K\u2013$440K",
+   "posted": "2026-12-16",
+   "age_days": 0,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-okta-8488176",
+   "company": "Okta",
+   "status": "",
+   "title": "Strategic Account Executive",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176",
+   "category": "Enterprise AE",
+   "location": "Massachusetts Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
    "posted": "2026-12-16",
    "age_days": 0,
    "stale": false,
@@ -4702,13 +4702,13 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8214600003",
+   "id": "gh-fivetran-8214601003",
    "company": "Fivetran",
    "status": "",
    "title": "Manager, Technical Enablement",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
    "category": "Deal Desk / GTM Ops",
-   "location": "Remote, Texas, United States, AMER",
+   "location": "Remote, Colorado, United States, AMER",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -4722,13 +4722,13 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8214601003",
+   "id": "gh-fivetran-8214600003",
    "company": "Fivetran",
    "status": "",
    "title": "Manager, Technical Enablement",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
    "category": "Deal Desk / GTM Ops",
-   "location": "Remote, Colorado, United States, AMER",
+   "location": "Remote, Texas, United States, AMER",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -4782,13 +4782,13 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8210997003",
+   "id": "gh-fivetran-8211025003",
    "company": "Fivetran",
    "status": "",
    "title": "Senior Pricing Enablement Manager",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8210997003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8211025003",
    "category": "Deal Desk / GTM Ops",
-   "location": "Remote, Colorado, United States, AMER",
+   "location": "Remote, Texas, United States, AMER",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -4802,13 +4802,13 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8211025003",
+   "id": "gh-fivetran-8210997003",
    "company": "Fivetran",
    "status": "",
    "title": "Senior Pricing Enablement Manager",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8211025003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8210997003",
    "category": "Deal Desk / GTM Ops",
-   "location": "Remote, Texas, United States, AMER",
+   "location": "Remote, Colorado, United States, AMER",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -15235,7 +15235,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 335
+   "open_roles": 334
   },
   {
    "company": "Hex",
