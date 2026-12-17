@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:34+00:00",
+ "updated": "2026-12-17T00:36+00:00",
  "postings": [
   {
    "id": "ab-ramp-baf0a4d2-e07e-4f76-af85-d85c91f479a4",
@@ -179,7 +179,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-39653b5a-226b-4cb3-93db-7791d965ecee",
@@ -199,7 +199,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-brex-8987132002",
@@ -499,7 +499,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-7ff38370-865b-4c0a-802f-235bd87a74c3",
@@ -519,7 +519,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9",
@@ -539,7 +539,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-ramp-f9549c76-1a7b-4463-aae2-0733c15c1455",
@@ -659,7 +659,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-brex-8979096002",
@@ -1079,7 +1079,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-alloy-8986733002",
@@ -1139,7 +1139,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-iterable-25f74ecf-3915-480b-be52-b39a551ce06a",
@@ -1159,7 +1159,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-grafanalabs-6265747004",
@@ -1179,7 +1179,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-grafanalabs-6265755004",
@@ -1199,7 +1199,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-grafanalabs-6265846004",
@@ -1219,7 +1219,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-fivetran-8235735003",
@@ -1239,7 +1239,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-fivetran-8235731003",
@@ -1259,7 +1259,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-openai-21a5e85b-631b-4afb-8bdf-3449ca9a6ddc",
@@ -1399,7 +1399,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-fivetran-8233093003",
@@ -1419,7 +1419,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-gomotive-8981880002",
@@ -1579,7 +1579,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-6c29a351-b02c-4134-8bab-bf7dbbf9d07f",
@@ -1599,7 +1599,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-92b716c8-3d5c-44d1-8422-dc178fef25f6",
@@ -1619,7 +1619,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-c3a6792a-cbb1-46ae-8412-8807b8a4847a",
@@ -1639,7 +1639,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-launchdarkly-8231723003",
@@ -1659,7 +1659,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-launchdarkly-8231767003",
@@ -1679,7 +1679,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-fivetran-8231862003",
@@ -1699,7 +1699,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-f4ee0ed6-e759-4f38-8e61-0831bccfaadd",
@@ -2039,7 +2039,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-ec3d3b54-226c-450f-ac0a-842126d91309",
@@ -2219,7 +2219,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-rogo-60e9dec1-3ae6-46f4-abb9-4c4bedf1d5a0",
@@ -2599,7 +2599,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-stripe-8386606",
@@ -2779,7 +2779,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-stripe-8421263",
@@ -2879,7 +2879,7 @@
    "stale": false,
    "source": "Lever",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-ramp-ed1cdf7e-eb48-43bf-abc7-b058224492fc",
@@ -3119,7 +3119,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-dataiku-6266597004",
@@ -3139,7 +3139,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-anthropic-5491573008",
@@ -3319,7 +3319,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-openai-9b2ea00e-f5ef-4542-b4cf-9f85a2930a1f",
@@ -3739,7 +3739,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 85,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-junipersquare-f4864a91-dfc8-47f4-b0af-ae3fb3f65557",
@@ -3759,7 +3759,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-samsara-8152921",
@@ -3839,7 +3839,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-aaff0a7c-1790-44eb-bebe-e86cb0df3396",
@@ -3859,7 +3859,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-103d8c64-50df-46d9-b7e0-a82fedd6493a",
@@ -3999,7 +3999,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-tines-6281832004",
@@ -4019,7 +4019,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-ccb0fdf1-6223-4ecf-80a4-2060bdd721c6",
@@ -4039,7 +4039,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-grafanalabs-6284180004",
@@ -4059,7 +4059,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-f7b62ce0-5b6e-4c88-b535-50da4cc96ff3",
@@ -4199,7 +4199,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
@@ -4279,7 +4279,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-iterable-1e52a0c5-4d25-48a5-b3a6-01e57d379703",
@@ -4299,7 +4299,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-posthog-a1639467-d34d-4817-835a-b4b5be320129",
@@ -4319,7 +4319,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-plaid-f32b0212-1da8-47f4-ae5a-7a66404d822c",
@@ -4399,7 +4399,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-baseten-54aab67c-f5c5-492a-be4f-cbc27115eac8",
@@ -4579,7 +4579,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-temporal-fc3931d3-b259-4a22-91f5-d5a16751ecbc",
@@ -4819,7 +4819,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-fivetran-8214600003",
@@ -4839,7 +4839,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-fivetran-8214601003",
@@ -4859,7 +4859,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-gomotive-8949125002",
@@ -4959,7 +4959,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-fivetran-8211025003",
@@ -4979,7 +4979,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-baseten-daaaa311-600a-4cb5-a21b-35614a4ba282",
@@ -5119,7 +5119,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-61e84a36-77b0-4ff2-b506-2d3db63081be",
@@ -5139,7 +5139,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-43795357-543a-437a-b644-e7daf5be4021",
@@ -5159,7 +5159,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-af586494-e4d1-48ed-b734-5b7f51902f04",
@@ -5179,7 +5179,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-grafanalabs-6265775004",
@@ -5199,7 +5199,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-grafanalabs-6265848004",
@@ -5219,7 +5219,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-openai-513e213c-2cb1-40d2-950d-3919ff5a68b5",
@@ -5299,7 +5299,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-cohere-40060bf5-5fb1-4969-ba7b-da27ce4a9e38",
@@ -5379,7 +5379,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-chainguard-4729544006",
@@ -5399,7 +5399,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-9477c9e5-0745-47e8-b8be-15371da2bdae",
@@ -5419,7 +5419,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-openai-695f73a5-00f5-416a-8939-78571263819b",
@@ -5619,7 +5619,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-stripe-8368638",
@@ -5979,7 +5979,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-anthropic-5461190008",
@@ -6339,7 +6339,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-faire-8923085002",
@@ -6359,7 +6359,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-ramp-a5c7c68a-33f9-4f78-929e-29b58f26d22a",
@@ -6739,7 +6739,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-rogo-a8715a30-874b-447f-9829-78d772ec060a",
@@ -6879,7 +6879,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-baseten-e3677df5-97b8-4a90-8ed8-135742c675f6",
@@ -7159,7 +7159,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-3e165ca5-0fb6-412d-b76c-d8f8045bd418",
@@ -7179,7 +7179,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-stripe-8248092",
@@ -7299,7 +7299,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-442e5420-f8c9-4ca3-a613-c665f29e355e",
@@ -7319,7 +7319,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-alphasense-8853248002",
@@ -7382,26 +7382,6 @@
    "new": false
   },
   {
-   "id": "gh-anthropic-5391253008",
-   "company": "Anthropic",
-   "status": "",
-   "title": "Partner Manager, Microsoft Co-sell",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391253008",
-   "category": "Partnerships / BD",
-   "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$215K\u2013$300K",
-   "posted": "2026-09-24",
-   "age_days": 82,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "gh-datadog-8234190",
    "company": "Datadog",
    "status": "",
@@ -7438,6 +7418,26 @@
    "age_days": 83,
    "stale": false,
    "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "gh-anthropic-5391253008",
+   "company": "Anthropic",
+   "status": "",
+   "title": "Partner Manager, Microsoft Co-sell",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391253008",
+   "category": "Partnerships / BD",
+   "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$215K\u2013$300K",
+   "posted": "2026-09-24",
+   "age_days": 83,
+   "stale": false,
+   "source": "Greenhouse",
    "score": 80,
    "new": false
   },
@@ -7659,7 +7659,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-7cc69253-b0e2-4ca4-bb13-d3f0ccb7be93",
@@ -7679,7 +7679,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-d2d57fe8-0fe1-4436-b646-d361493e3b9b",
@@ -7699,7 +7699,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-temporal-48072bf7-9536-4fc6-903a-706cc15be276",
@@ -8139,7 +8139,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-supabase-090aa2a7-e0ee-49a6-837e-6817147d2d31",
@@ -8279,7 +8279,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-databricks-8920011002",
@@ -8339,7 +8339,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-nooks-d0c78b9b-9ed9-44ce-b9db-ecfd68d174f5",
@@ -8439,7 +8439,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-gomotive-8926636002",
@@ -8499,7 +8499,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-grafanalabs-6231148004",
@@ -8519,7 +8519,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-stripe-8234710",
@@ -8699,7 +8699,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-samsara-8325412",
@@ -8959,7 +8959,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-samsara-8319788",
@@ -9019,7 +9019,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-nooks-c1de77fc-cedf-4b7f-910f-14d6d0ec0fd3",
@@ -9159,7 +9159,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-2e064aa4-effe-40db-ad73-daa8fa325b7d",
@@ -9559,7 +9559,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-openai-2f00791f-b026-4138-91ad-f5e75929dc7b",
@@ -9759,7 +9759,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-spade-dd8dac4f-c69a-49cd-b0ca-950d67a96295",
@@ -9899,7 +9899,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-openai-a244270d-9308-4124-82d5-9c0b91eae1f2",
@@ -9939,7 +9939,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-nooks-7e6ad5aa-096f-45dd-93dd-4230a3e82844",
@@ -9999,7 +9999,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-sardine-9d6e2797-71e3-4244-9cf0-7ccbf0f707da",
@@ -10519,7 +10519,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 60,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-chainguard-4727322006",
@@ -10539,7 +10539,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 60,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-samsara-8332757",
@@ -10719,7 +10719,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 60,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-attio-acbedaad-aa1e-4c9f-bce2-cca372cd2751",
@@ -10899,7 +10899,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-85834bac-f4f6-4713-b642-d49006e3a842",
@@ -10939,7 +10939,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-ramp-8f3c27f0-50fb-47ba-a3dd-597428380843",
@@ -10979,7 +10979,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-vercel-6188894004",
@@ -11279,7 +11279,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-anthropic-5391184008",
@@ -11339,7 +11339,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-anthropic-5400138008",
@@ -11379,7 +11379,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-spade-c7132883-f918-444f-95c4-37ee03ff5afd",
@@ -11539,7 +11539,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-bd1f50b3-e6c4-4e53-831c-5751d5941997",
@@ -12179,7 +12179,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-legora-bd2520a2-9321-4df2-8a21-2e98876223fe",
@@ -13159,7 +13159,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-ramp-8c004352-f162-4d89-858f-75a649e77ec4",
@@ -13219,7 +13219,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-tripactions-7253232",
@@ -13319,7 +13319,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-databricks-8103500002",
@@ -13379,7 +13379,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-85c00ebc-7d74-4f63-bebd-ed1dfdf0b442",
@@ -13399,7 +13399,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-d64ad5f1-7266-4b94-bf99-fd4ab5f18693",
@@ -13419,7 +13419,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-4ec9e29c-1281-44d4-8b4c-2ad1c52e7b33",
@@ -13439,7 +13439,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-8ba4a378-b115-45eb-b0db-7ad13689fd63",
@@ -13459,7 +13459,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-3cfc00a3-68a2-48e4-acec-187c77425b2e",
@@ -13479,7 +13479,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-a337f050-4f80-41a7-b20c-0963619812c9",
@@ -13499,7 +13499,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-figma-5558737004",
@@ -13819,7 +13819,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-fd6227d2-56d4-4523-89b1-0ccfb1653c3d",
@@ -13939,7 +13939,7 @@
    "stale": true,
    "source": "Lever",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-gomotive-8782390002",
@@ -13979,7 +13979,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-launchdarkly-7991855003",
@@ -13999,7 +13999,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-baseten-768bca5d-287f-405a-b677-605317607178",
@@ -14082,26 +14082,6 @@
    "new": false
   },
   {
-   "id": "ab-openai-673ca4f5-b5dc-448f-be3c-4f888a6d13ed",
-   "company": "OpenAI",
-   "status": "",
-   "title": "Account Director, Digital Native Large Enterprise",
-   "url": "https://jobs.ashbyhq.com/openai/673ca4f5-b5dc-448f-be3c-4f888a6d13ed",
-   "category": "Enterprise AE",
-   "location": "San Francisco / Seattle / US - Remote",
-   "tag": "Remote",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.",
-   "pay": "$200K \u2013 $225K \u2022 Offers Equity \u2022 Offers Commission \u2022 Multiple Ranges",
-   "posted": "2026-09-03",
-   "age_days": 104,
-   "stale": true,
-   "source": "Ashby",
-   "score": 40,
-   "new": false
-  },
-  {
    "id": "gh-samsara-8162034",
    "company": "Samsara",
    "status": "",
@@ -14158,6 +14138,26 @@
    "age_days": 104,
    "stale": true,
    "source": "Greenhouse",
+   "score": 40,
+   "new": false
+  },
+  {
+   "id": "ab-openai-673ca4f5-b5dc-448f-be3c-4f888a6d13ed",
+   "company": "OpenAI",
+   "status": "",
+   "title": "Account Director, Digital Native Large Enterprise",
+   "url": "https://jobs.ashbyhq.com/openai/673ca4f5-b5dc-448f-be3c-4f888a6d13ed",
+   "category": "Enterprise AE",
+   "location": "San Francisco / Seattle / US - Remote",
+   "tag": "Remote",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.",
+   "pay": "$200K \u2013 $225K \u2022 Offers Equity \u2022 Offers Commission \u2022 Multiple Ranges",
+   "posted": "2026-09-03",
+   "age_days": 105,
+   "stale": true,
+   "source": "Ashby",
    "score": 40,
    "new": false
   },
@@ -14379,7 +14379,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-arcadia-bc61c1d1-8824-43b3-a90d-a0016c8c5989",
@@ -14399,7 +14399,7 @@
    "stale": true,
    "source": "Lever",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-datadog-8021535",
@@ -14519,7 +14519,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-ramp-707d5f91-bcf7-42b2-a0e6-8130bf13e56b",
@@ -14699,7 +14699,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-samsara-8099250",
@@ -14859,7 +14859,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-fivetran-7805078003",
@@ -14879,7 +14879,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-plaid-3a0611c3-7b8e-4962-bb48-dcd7ba04f352",
@@ -15039,7 +15039,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-fivetran-7790852003",
@@ -15059,7 +15059,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-nooks-37d63757-9d43-4a8d-ba20-b7899d93e4e4",
@@ -15299,7 +15299,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-gleanwork-4694661005",
@@ -15359,7 +15359,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-plaid-b9a8a319-ee80-4e91-95d8-4e5d3ca1336a",
@@ -15519,7 +15519,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-airtable-8403127002",
@@ -16739,7 +16739,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 30,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-alloy-8726449002",
@@ -16939,7 +16939,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 30,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-airtable-8403107002",
