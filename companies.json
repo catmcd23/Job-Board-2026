@@ -20,7 +20,6 @@
 
     {"name": "Mercury", "slug": "mercury", "ats": "greenhouse"},
     {"name": "Plaid", "slug": "plaid", "ats": "lever"},
-    {"name": "Stripe", "slug": "stripe", "ats": "greenhouse"},
     {"name": "Modern Treasury", "slug": "moderntreasury", "ats": "ashby"},
     {"name": "Rho", "slug": "rho"},
     {"name": "Unit", "slug": "unit"},
@@ -38,7 +37,6 @@
     {"name": "AlphaSense", "slug": "alphasense", "ats": "greenhouse"},
     {"name": "Hebbia", "slug": "hebbia"},
 
-    {"name": "Anthropic", "slug": "anthropic", "ats": "greenhouse"},
     {"name": "Perplexity", "slug": "perplexity", "ats": "ashby"},
     {"name": "ElevenLabs", "slug": "elevenlabs", "ats": "ashby"},
     {"name": "Cursor (Anysphere)", "slug": "anysphere", "ats": "ashby"},
@@ -63,12 +61,10 @@
     {"name": "Retool", "slug": "retool"},
     {"name": "Airtable", "slug": "airtable", "ats": "greenhouse"},
     {"name": "Figma", "slug": "figma", "ats": "greenhouse"},
-    {"name": "Datadog", "slug": "datadog", "ats": "greenhouse"},
     {"name": "MongoDB", "slug": "mongodb", "ats": "greenhouse"},
     {"name": "Databricks", "slug": "databricks", "ats": "greenhouse"},
     {"name": "Sigma Computing", "slug": "sigmacomputing", "ats": "greenhouse"},
     {"name": "dbt Labs", "slug": "dbtlabsinc", "ats": "greenhouse"},
-    {"name": "Samsara", "slug": "samsara", "ats": "greenhouse"},
     {"name": "Vanta", "slug": "vanta", "ats": "ashby"},
     {"name": "Drata", "slug": "drata"},
     {"name": "Ironclad", "slug": "ironclad", "ats": "greenhouse"},
@@ -157,7 +153,6 @@
 
     {"name": "Twilio", "slug": "twilio"},
     {"name": "Okta", "slug": "okta"},
-    {"name": "Cloudflare", "slug": "cloudflare"},
     {"name": "Zendesk", "slug": "zendesk"},
     {"name": "Toast", "slug": "toast"},
     {"name": "Klaviyo", "slug": "klaviyo"},
