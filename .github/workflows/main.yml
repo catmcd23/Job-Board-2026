@@ -1,6 +1,8 @@
 name: Update jobs
 
 on:
+  push:
+    branches-ignore: [probe]
   schedule:
         - cron: "0 * * * *"     # every hour, every day
   workflow_dispatch:           # adds a "Run workflow" button under Actions
