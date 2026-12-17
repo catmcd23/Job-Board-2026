@@ -18,8 +18,6 @@
     {"name": "Motive", "slug": "gomotive", "ats": "lever"},
     {"name": "Palantir", "slug": "palantir", "ats": "lever"},
 
-    {"name": "Ramp", "slug": "ramp", "ats": "ashby"},
-    {"name": "Brex", "slug": "brex", "ats": "greenhouse"},
     {"name": "Mercury", "slug": "mercury", "ats": "greenhouse"},
     {"name": "Plaid", "slug": "plaid", "ats": "lever"},
     {"name": "Stripe", "slug": "stripe", "ats": "greenhouse"},
@@ -41,7 +39,6 @@
     {"name": "Hebbia", "slug": "hebbia"},
 
     {"name": "Anthropic", "slug": "anthropic", "ats": "greenhouse"},
-    {"name": "OpenAI", "slug": "openai", "ats": "ashby"},
     {"name": "Perplexity", "slug": "perplexity", "ats": "ashby"},
     {"name": "ElevenLabs", "slug": "elevenlabs", "ats": "ashby"},
     {"name": "Cursor (Anysphere)", "slug": "anysphere", "ats": "ashby"},
