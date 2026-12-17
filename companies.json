@@ -61,7 +61,6 @@
     {"name": "Retool", "slug": "retool"},
     {"name": "Airtable", "slug": "airtable", "ats": "greenhouse"},
     {"name": "Figma", "slug": "figma", "ats": "greenhouse"},
-    {"name": "MongoDB", "slug": "mongodb", "ats": "greenhouse"},
     {"name": "Databricks", "slug": "databricks", "ats": "greenhouse"},
     {"name": "Sigma Computing", "slug": "sigmacomputing", "ats": "greenhouse"},
     {"name": "dbt Labs", "slug": "dbtlabsinc", "ats": "greenhouse"},
@@ -149,7 +148,6 @@
     {"name": "Talkdesk", "slug": "talkdesk"},
     {"name": "Thoropass", "slug": "thoropass"},
     {"name": "Vendr", "slug": "vendr"},
-    {"name": "Verkada", "slug": "verkada"},
 
     {"name": "Twilio", "slug": "twilio"},
     {"name": "Okta", "slug": "okta"},
