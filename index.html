@@ -113,6 +113,16 @@
 
 <script>
 const CATS = ["All","Mid-Market AE","Enterprise AE","Founding / SMB AE","Account Executive","Account Manager / Expansion","Partnerships / BD","Deal Desk / GTM Ops"];
+// Long multi-location lists ("New York / Maryland - Remote / ...") collapse to one line.
+function shortLoc(p){
+  const parts = (p.location||"").split(/\s*(?:\/|;|\|)\s*/).filter(Boolean);
+  if (parts.length <= 2) return p.location || "";
+  const nyc = parts.find(x => /new york|nyc|brooklyn|manhattan/i.test(x));
+  const remote = parts.some(x => /remote/i.test(x));
+  const first = nyc || parts[0];
+  const rest = parts.length - 1;
+  return `${first}${remote && !/remote/i.test(first) ? " + Remote" : ""} (+${rest} more)`;
+}
 const TAGS = ["All","NYC","Remote"];
 const OFFS = ["All","5 days","4 days","3 days","1–2 days","Hybrid, days not stated","On-site, days not stated","Remote","Not stated"];
 function offBucket(p){
@@ -166,7 +176,7 @@ function render(){
       <td><span class="co">${esc(p.company)}</span>${p.status?`<span class="tag status">${esc(p.status)}</span>`:""}</td>
       <td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>${p.new?'<span class="tag new">New</span>':""}${p.stale?'<span class="tag stale">Old post</span>':""}${p.pay?`<div class="small muted">${esc(p.pay)}</div>`:""}</td>
       <td class="small">${esc(p.category)}</td>
-      <td class="small">${esc(p.location)}${p.location.trim().toLowerCase()!==p.tag.toLowerCase()?`<br><span class="muted">${esc(p.tag)}</span>`:""}</td>
+      <td class="small" title="${esc(p.location)}">${esc(shortLoc(p))}${shortLoc(p).trim().toLowerCase()!==p.tag.toLowerCase()?`<br><span class="muted">${esc(p.tag)}</span>`:""}</td>
       <td class="small"${p.office_quote?` title="${esc(p.office_quote)}" style="cursor:help;text-decoration:underline dotted"`:""}>${esc(p.office)}</td>
       <td class="small" style="white-space:nowrap">${esc(p.posted)}</td>
       <td class="small muted">${esc(p.source)}</td>
