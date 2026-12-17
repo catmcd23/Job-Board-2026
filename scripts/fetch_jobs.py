@@ -288,6 +288,28 @@ JSEARCH_QUERIES = ["account executive in New York, NY", "partnerships manager in
                    "partnerships remote"]
 
 
+JUNK_PUBLISHERS = re.compile(
+    r"jobleads|talent\.com|trabajo|vizajobs|jobgether|ladders|jooble|recruit\.net|bebee|dailyremote|"
+    r"npo\.net|idealist|simplyhired|adzuna|careerbuilder|lensa|jobright|salary\.com|monster|whatjobs|"
+    r"learn4good|tallo|jobilize|snagajob|myjobhelper|clearancejobs|jobsora|jobrapido|neuvoo|getwork|"
+    r"himalayas|remoterocketship|wellfound|builtin|^jobs$|hiring cafe|careerjet|jobvertise|teal|"
+    r"selby jennings|robert half|recruiter|staffing", re.I)
+
+
+def best_apply(j):
+    """Pick a link that isn't a junk aggregator repost: the company's own site first,
+    then LinkedIn/Indeed/ZipRecruiter/Glassdoor. Returns (publisher, link) or (None, None)."""
+    opts = list(j.get("apply_options") or [])
+    opts.append({"publisher": j.get("job_publisher"), "apply_link": j.get("job_apply_link"),
+                 "is_direct": j.get("job_apply_is_direct")})
+    good = [o for o in opts if o.get("apply_link") and not JUNK_PUBLISHERS.search(o.get("publisher") or "")]
+    if not good:
+        return None, None
+    big = re.compile(r"linkedin|indeed|ziprecruiter|glassdoor", re.I)
+    good.sort(key=lambda o: (big.search(o.get("publisher") or "") is not None, not o.get("is_direct")))
+    return good[0].get("publisher") or "Web", good[0]["apply_link"]
+
+
 def from_jsearch(exclude):
     """Open-web search (Google Jobs via RapidAPI's JSearch). Calls the API at most once
     every 20 hours to stay inside the free plan; other runs reuse the saved results."""
@@ -334,10 +356,13 @@ def from_jsearch(exclude):
         seen_ids.add(j.get("job_id"))
         loc = ", ".join(x for x in [j.get("job_city"), j.get("job_state")] if x)
         lo, hi = j.get("job_min_salary"), j.get("job_max_salary")
-        out.append((emp, {
+        pub, link = best_apply(j)
+        if not link:
+            continue  # only posted on aggregator/repost sites
+        out.append((emp, pub, {
             "id": f"js-{j.get('job_id')}",
             "title": j.get("job_title") or "",
-            "url": j.get("job_apply_link") or "",
+            "url": link,
             "location": ("Remote" + (f" ({loc})" if loc else "")) if j.get("job_is_remote") else loc,
             "remote_flag": bool(j.get("job_is_remote")),
             "country": j.get("job_country") or "",
@@ -589,8 +614,8 @@ def main():
     cfg = load(COMPANIES, {})
     exclude = {n.lower() for n in cfg.get("exclude_companies", [])} | {c["name"].lower() for c in companies}
     web = from_jsearch(exclude)
-    for emp, j in web:
-        add_postings(postings, emp, [j], "Web search", status, seen, first_run)
+    for emp, pub, j in web:
+        add_postings(postings, emp, [j], f"Web · {pub}", status, seen, first_run)
     if web:
         print(f"  web search: {len(web)} postings from other companies")
 
