@@ -22,11 +22,14 @@ jobs:
           python-version: "3.12"
       - name: Fetch postings
         run: python scripts/fetch_jobs.py
+        env:
+          JSEARCH_API_KEY: ${{ secrets.JSEARCH_API_KEY }}
       - name: Save results
         run: |
           git config user.name "job-radar-bot"
           git config user.email "job-radar-bot@users.noreply.github.com"
           git add data.json seen.json
+          [ -f jsearch.json ] && git add jsearch.json || true
           git diff --cached --quiet || git commit -m "Update jobs $(date -u +%F)"
           git pull --rebase -X theirs origin main || true
           git push

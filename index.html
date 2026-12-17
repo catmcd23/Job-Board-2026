@@ -104,11 +104,11 @@
   </details>
   <details id="miss-box">
     <summary id="miss-h">Not found on any board</summary>
-    <p class="small muted">These slugs didn't match Greenhouse, Lever or Ashby. Fix the slug in <code>companies.json</code> (it's the last part of the company's careers URL, e.g. jobs.ashbyhq.com/<b>slug</b>), or the company may use a different system.</p>
+    <p class="small muted">These slugs didn't match Greenhouse, Lever, Ashby or SmartRecruiters. For a Workday board, set <code>"ats": "workday"</code> and use the board address as the slug (e.g. acme.wd5.myworkdayjobs.com/External). Fix the slug in <code>companies.json</code> (it's the last part of the company's careers URL, e.g. jobs.ashbyhq.com/<b>slug</b>), or the company may use a different system.</p>
     <div class="cols" id="miss"></div>
   </details>
 
-  <footer>Sources: public Greenhouse, Lever and Ashby job boards. Updates automatically every weekday morning. Track applications in <code>status.json</code>.</footer>
+  <footer>Sources: public Greenhouse, Lever, Ashby, SmartRecruiters and Workday job boards, plus a daily web search. Updates automatically every hour. Track applications in <code>status.json</code>.</footer>
 </div>
 
 <script>
@@ -203,7 +203,7 @@ Promise.all([
   data.statusCount = Object.keys(st).length;
   DATA = data;
   const u = new Date(data.updated);
-  $("sub").textContent = `Updated ${u.toLocaleString([], {month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"})} · Sources: Greenhouse, Lever, Ashby`;
+  $("sub").textContent = `Updated ${u.toLocaleString([], {month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"})} · Sources: Greenhouse, Lever, Ashby, SmartRecruiters, Workday, web search`;
   $("cov-h").textContent = `Board coverage (${data.coverage.length} companies)`;
   $("cov").innerHTML = data.coverage.map(c => `<div>${esc(c.company)} <span class="muted">— ${esc(c.ats)}:${esc(c.slug)} · ${c.open_roles} open</span></div>`).join("");
   if (data.missing.length){

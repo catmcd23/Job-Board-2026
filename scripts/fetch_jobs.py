@@ -13,6 +13,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -138,14 +139,217 @@ def from_ashby(slug):
     return out
 
 
-FETCHERS = {"greenhouse": from_greenhouse, "lever": from_lever, "ashby": from_ashby}
-ATS_LABEL = {"greenhouse": "Greenhouse", "lever": "Lever", "ashby": "Ashby"}
+def post_json(url, body):
+    req = urllib.request.Request(url, data=json.dumps(body).encode("utf-8"), method="POST",
+                                 headers={**UA, "Content-Type": "application/json", "Accept": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return json.loads(r.read().decode("utf-8"))
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ValueError):
+        return None
+
+
+def worth_details(job):
+    """Cheap check before fetching a full description: right kind of role, right place
+    (or a location we can't judge yet, like "3 Locations")."""
+    if not categorize(job["title"])[0]:
+        return False
+    loc = job["location"] or ""
+    return bool(location_tag(job)) or re.search(r"\d+ locations?", loc, re.I) or not loc.strip()
+
+
+def from_smartrecruiters(slug):
+    base = f"https://api.smartrecruiters.com/v1/companies/{slug}/postings"
+    items, offset = [], 0
+    while True:
+        d = get_json(f"{base}?limit=100&offset={offset}")
+        if not d or "content" not in d:
+            if offset == 0:
+                return None
+            break
+        items += d["content"]
+        offset += 100
+        if offset >= (d.get("totalFound") or 0) or not d["content"] or offset >= 2000:
+            break
+    if not items:
+        return []  # board exists but empty, or unknown company (treated as not found unless ats is set)
+    out = []
+    for j in items:
+        loc = j.get("location") or {}
+        job = {
+            "id": f"sr-{slug}-{j.get('id')}",
+            "title": j.get("name", ""),
+            "url": f"https://jobs.smartrecruiters.com/{slug}/{j.get('id')}",
+            "location": loc.get("fullLocation") or ", ".join(x for x in [loc.get("city"), loc.get("region"), (loc.get("country") or "").upper()] if x),
+            "remote_flag": bool(loc.get("remote")),
+            "country": (loc.get("country") or ""),
+            "workplace": "remote" if loc.get("remote") else ("hybrid" if loc.get("hybrid") else ""),
+            "desc": "",
+            "pay_hint": "",
+            "posted": j.get("releasedDate"),
+        }
+        if worth_details(job):
+            det = get_json(f"{base}/{j.get('id')}") or {}
+            secs = ((det.get("jobAd") or {}).get("sections") or {})
+            job["desc"] = "\n".join(plain((secs.get(k) or {}).get("text")) for k in
+                                    ("jobDescription", "qualifications", "additionalInformation", "companyDescription")).strip()
+            job["url"] = det.get("postingUrl") or job["url"]
+            time.sleep(0.1)
+        out.append(job)
+    return out
+
+
+WORKDAY_SEARCHES = ["account executive", "partner", "partnerships", "account manager", "sales",
+                    "deal desk", "revenue operations", "business development", "alliances"]
+
+
+def workday_parts(slug):
+    """'acme.wd5.myworkdayjobs.com/External' (or a full careers URL) -> (host, tenant, site)."""
+    s = re.sub(r"^https?://", "", slug.strip()).rstrip("/")
+    host, _, path = s.partition("/")
+    parts = [p for p in path.split("/") if p and not re.fullmatch(r"[a-z]{2}-[A-Z]{2}", p)]
+    if not host or not parts:
+        return None
+    return host, host.split(".")[0], parts[0]
+
+
+def workday_posted(txt):
+    t = (txt or "").lower()
+    now = datetime.now(timezone.utc)
+    if "today" in t:
+        days = 0
+    elif "yesterday" in t:
+        days = 1
+    else:
+        m = re.search(r"(\d+)\+?\s*days?", t)
+        if not m:
+            return None
+        days = int(m.group(1))
+    return datetime.fromtimestamp(now.timestamp() - days * 86400, tz=timezone.utc).isoformat()
+
+
+def from_workday(slug):
+    p = workday_parts(slug)
+    if not p:
+        return None
+    host, tenant, site = p
+    api = f"https://{host}/wday/cxs/{tenant}/{site}"
+    found, ok = {}, False
+    for q in WORKDAY_SEARCHES:
+        for offset in range(0, 200, 20):
+            d = post_json(f"{api}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": q})
+            if not d or "jobPostings" not in d:
+                break
+            ok = True
+            for j in d["jobPostings"]:
+                if j.get("externalPath"):
+                    found.setdefault(j["externalPath"], j)
+            if len(d["jobPostings"]) < 20:
+                break
+            time.sleep(0.1)
+    if not ok:
+        return None
+    out = []
+    for path, j in found.items():
+        job = {
+            "id": f"wd-{tenant}-{path.rsplit('_', 1)[-1]}",
+            "title": j.get("title", ""),
+            "url": f"https://{host}/{site}{path}",
+            "location": j.get("locationsText") or "",
+            "remote_flag": False,
+            "country": "",
+            "workplace": "",
+            "desc": "",
+            "pay_hint": "",
+            "posted": workday_posted(j.get("postedOn")),
+        }
+        if not worth_details(job):
+            continue  # Workday boards are huge; only keep what could make the cut
+        det = (get_json(f"{api}{path}") or {}).get("jobPostingInfo") or {}
+        if det:
+            locs = [det.get("location") or ""] + list(det.get("additionalLocations") or [])
+            job["location"] = " / ".join(l for l in locs if l) or job["location"]
+            rt = (det.get("remoteType") or "").lower()
+            job["remote_flag"] = "remote" in rt
+            job["workplace"] = "remote" if "remote" in rt else ("hybrid" if "hybrid" in rt else ("on-site" if "site" in rt or "office" in rt else ""))
+            job["country"] = ((det.get("country") or {}).get("descriptor") or "")
+            job["desc"] = plain(det.get("jobDescription"))
+            job["url"] = det.get("externalUrl") or job["url"]
+            if det.get("startDate"):
+                job["posted"] = det["startDate"]
+        out.append(job)
+        time.sleep(0.1)
+    return out
+
+
+JSEARCH = ROOT / "jsearch.json"
+JSEARCH_QUERIES = ["account executive in New York, NY", "partnerships manager in New York, NY",
+                   "deal desk OR revenue operations in New York, NY", "account executive remote",
+                   "partnerships remote"]
+
+
+def from_jsearch(exclude):
+    """Open-web search (Google Jobs via RapidAPI's JSearch). Calls the API at most once
+    every 20 hours to stay inside the free plan; other runs reuse the saved results."""
+    import os
+    key = os.environ.get("JSEARCH_API_KEY", "").strip()
+    if not key:
+        return []
+    cache = load(JSEARCH, {})
+    fresh = False
+    try:
+        fresh = (datetime.now(timezone.utc) - datetime.fromisoformat(cache["fetched_at"])).total_seconds() < 20 * 3600
+    except Exception:
+        pass
+    if not fresh:
+        raw = []
+        for q in JSEARCH_QUERIES:
+            url = ("https://jsearch.p.rapidapi.com/search?" +
+                   urllib.parse.urlencode({"query": q, "page": 1, "num_pages": 1, "country": "us", "date_posted": "week"}))
+            req = urllib.request.Request(url, headers={**UA, "X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"})
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    raw += (json.loads(r.read().decode("utf-8")).get("data") or [])
+            except Exception as e:
+                print(f"  JSearch failed for '{q}': {e}", file=sys.stderr)
+            time.sleep(1)
+        if raw:
+            cache = {"fetched_at": datetime.now(timezone.utc).isoformat(), "jobs": raw}
+            JSEARCH.write_text(json.dumps(cache))
+    out, seen_ids = [], set()
+    for j in cache.get("jobs", []):
+        emp = (j.get("employer_name") or "").strip()
+        if not emp or emp.lower() in exclude or j.get("job_id") in seen_ids:
+            continue
+        seen_ids.add(j.get("job_id"))
+        loc = ", ".join(x for x in [j.get("job_city"), j.get("job_state")] if x)
+        lo, hi = j.get("job_min_salary"), j.get("job_max_salary")
+        out.append((emp, {
+            "id": f"js-{j.get('job_id')}",
+            "title": j.get("job_title") or "",
+            "url": j.get("job_apply_link") or "",
+            "location": ("Remote" + (f" ({loc})" if loc else "")) if j.get("job_is_remote") else loc,
+            "remote_flag": bool(j.get("job_is_remote")),
+            "country": j.get("job_country") or "",
+            "workplace": "remote" if j.get("job_is_remote") else "",
+            "desc": j.get("job_description") or "",
+            "pay_hint": f"${int(lo)//1000}K–${int(hi)//1000}K" if lo and hi and (j.get("job_salary_period") or "YEAR") == "YEAR" else "",
+            "posted": j.get("job_posted_at_datetime_utc"),
+        }))
+    return out
+
+
+FETCHERS = {"greenhouse": from_greenhouse, "lever": from_lever, "ashby": from_ashby,
+            "smartrecruiters": from_smartrecruiters, "workday": from_workday}
+ATS_LABEL = {"greenhouse": "Greenhouse", "lever": "Lever", "ashby": "Ashby",
+             "smartrecruiters": "SmartRecruiters", "workday": "Workday"}
+GUESSABLE = ["greenhouse", "lever", "ashby", "smartrecruiters"]  # Workday needs its full board address
 
 
 def fetch_company(c):
     """Try the listed ATS first, then the others. Returns (ats, jobs) or (None, None)."""
     order = [c["ats"]] if c.get("ats") in FETCHERS else []
-    order += [a for a in FETCHERS if a not in order]
+    order += [a for a in GUESSABLE if a not in order]
     for ats in order:
         jobs = FETCHERS[ats](c["slug"])
         # An empty board on the listed ATS still counts as "found";
@@ -323,6 +527,38 @@ def load(path, default):
         return default
 
 
+def add_postings(postings, company, jobs, source, status, seen, first_run):
+    for j in jobs:
+        cat, pts = categorize(j["title"])
+        if not cat:
+            continue
+        tag = location_tag(j)
+        if not tag:
+            continue
+        age = days_old(j["posted"])
+        n_days, office_label, evidence = office_days(j["desc"], j["workplace"], tag)
+        postings.append({
+            "id": j["id"],
+            "company": company,
+            "status": status.get(company, ""),
+            "title": j["title"].strip(),
+            "url": j["url"],
+            "category": cat,
+            "location": j["location"],
+            "tag": tag,
+            "office_days": n_days,
+            "office": office_label,
+            "office_quote": evidence,
+            "pay": pay_range(j["desc"], j["pay_hint"]),
+            "posted": (j["posted"] or "")[:10],
+            "age_days": age,
+            "stale": age is not None and age > STALE_DAYS,
+            "source": source,
+            "score": score(pts, tag, age),
+            "new": (not first_run) and j["id"] not in seen,
+        })
+
+
 def main():
     companies = load(COMPANIES, {}).get("companies", [])
     status = {k: v for k, v in load(STATUS, {}).items() if not k.startswith("_")}
@@ -337,36 +573,16 @@ def main():
             print(f"  not found: {c['name']} ({c['slug']})", file=sys.stderr)
             continue
         coverage.append({"company": c["name"], "ats": ATS_LABEL[ats], "slug": c["slug"], "open_roles": len(jobs)})
-        for j in jobs:
-            cat, pts = categorize(j["title"])
-            if not cat:
-                continue
-            tag = location_tag(j)
-            if not tag:
-                continue
-            age = days_old(j["posted"])
-            n_days, office_label, evidence = office_days(j["desc"], j["workplace"], tag)
-            postings.append({
-                "id": j["id"],
-                "company": c["name"],
-                "status": status.get(c["name"], ""),
-                "title": j["title"].strip(),
-                "url": j["url"],
-                "category": cat,
-                "location": j["location"],
-                "tag": tag,
-                "office_days": n_days,
-                "office": office_label,
-                "office_quote": evidence,
-                "pay": pay_range(j["desc"], j["pay_hint"]),
-                "posted": (j["posted"] or "")[:10],
-                "age_days": age,
-                "stale": age is not None and age > STALE_DAYS,
-                "source": ATS_LABEL[ats],
-                "score": score(pts, tag, age),
-                "new": (not first_run) and j["id"] not in seen,
-            })
+        add_postings(postings, c["name"], jobs, ATS_LABEL[ats], status, seen, first_run)
         time.sleep(0.2)  # be polite to the job boards
+
+    cfg = load(COMPANIES, {})
+    exclude = {n.lower() for n in cfg.get("exclude_companies", [])} | {c["name"].lower() for c in companies}
+    web = from_jsearch(exclude)
+    for emp, j in web:
+        add_postings(postings, emp, [j], "Web search", status, seen, first_run)
+    if web:
+        print(f"  web search: {len(web)} postings from other companies")
 
     postings.sort(key=lambda p: (-p["score"], p["age_days"] if p["age_days"] is not None else 9999))
     out = {
