@@ -302,16 +302,26 @@ def from_jsearch(exclude):
     except Exception:
         pass
     if not fresh:
-        raw = []
+        raw, paths = [], ["/search", "/job-search", "/search-v2"]
         for q in JSEARCH_QUERIES:
-            url = ("https://jsearch.p.rapidapi.com/search?" +
-                   urllib.parse.urlencode({"query": q, "page": 1, "num_pages": 1, "country": "us", "date_posted": "week"}))
-            req = urllib.request.Request(url, headers={**UA, "X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"})
-            try:
-                with urllib.request.urlopen(req, timeout=30) as r:
-                    raw += (json.loads(r.read().decode("utf-8")).get("data") or [])
-            except Exception as e:
-                print(f"  JSearch failed for '{q}': {e}", file=sys.stderr)
+            for path in list(paths):
+                url = (f"https://jsearch.p.rapidapi.com{path}?" +
+                       urllib.parse.urlencode({"query": q, "country": "us", "date_posted": "week"}))
+                req = urllib.request.Request(url, headers={**UA, "X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"})
+                try:
+                    with urllib.request.urlopen(req, timeout=30) as r:
+                        data = json.loads(r.read().decode("utf-8")).get("data")
+                    # v5 returns {"jobs": [...], "cursor": ...}; older versions return a plain list
+                    raw += (data.get("jobs") or []) if isinstance(data, dict) else (data or [])
+                    paths = [path]  # remember the address that works
+                    break
+                except urllib.error.HTTPError as e:
+                    print(f"  JSearch {path} '{q}': HTTP {e.code}", file=sys.stderr)
+                    if e.code not in (404, 405):
+                        break
+                except Exception as e:
+                    print(f"  JSearch {path} '{q}': {e}", file=sys.stderr)
+                    break
             time.sleep(1)
         if raw:
             cache = {"fetched_at": datetime.now(timezone.utc).isoformat(), "jobs": raw}
