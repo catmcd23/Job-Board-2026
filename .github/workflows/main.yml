@@ -2,7 +2,7 @@ name: Update jobs
 
 on:
   schedule:
-        - cron: "0 */3 * * *"   # every 3 hours, every day
+        - cron: "0 * * * *"     # every hour, every day
   workflow_dispatch:           # adds a "Run workflow" button under Actions
 
 permissions:
