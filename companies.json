@@ -78,6 +78,49 @@
     {"name": "Watershed", "slug": "watershedclimate", "ats": "greenhouse"},
     {"name": "Temporal", "slug": "temporal"},
     {"name": "Statsig", "slug": "statsig"},
-    {"name": "Clari", "slug": "clari"}
+    {"name": "Clari", "slug": "clari"},
+
+    {"name": "Abnormal Security", "slug": "abnormalsecurity", "ats": "greenhouse"},
+    {"name": "Cribl", "slug": "cribl", "ats": "greenhouse"},
+    {"name": "Tines", "slug": "tines"},
+    {"name": "Chainguard", "slug": "chainguard"},
+    {"name": "1Password", "slug": "1password"},
+    {"name": "Material Security", "slug": "materialsecurity"},
+
+    {"name": "Flexport", "slug": "flexport", "ats": "greenhouse"},
+    {"name": "project44", "slug": "project44"},
+    {"name": "Stord", "slug": "stord"},
+
+    {"name": "Faire", "slug": "faire", "ats": "greenhouse"},
+    {"name": "Whatnot", "slug": "whatnot", "ats": "ashby"},
+    {"name": "Attentive", "slug": "attentive", "ats": "greenhouse"},
+    {"name": "Iterable", "slug": "iterable", "ats": "greenhouse"},
+    {"name": "beehiiv", "slug": "beehiiv"},
+
+    {"name": "Bilt Rewards", "slug": "biltrewards"},
+    {"name": "EliseAI", "slug": "eliseai"},
+    {"name": "Juniper Square", "slug": "junipersquare"},
+    {"name": "Canary Technologies", "slug": "canarytechnologies"},
+
+    {"name": "Coalition", "slug": "coalition"},
+    {"name": "Vouch", "slug": "vouch"},
+    {"name": "Newfront", "slug": "newfront"},
+    {"name": "Paxos", "slug": "paxos", "ats": "greenhouse"},
+
+    {"name": "EvenUp", "slug": "evenup"},
+    {"name": "Clio", "slug": "clio"},
+
+    {"name": "Arcadia", "slug": "arcadia"},
+    {"name": "Crusoe", "slug": "crusoe"},
+    {"name": "Flock Safety", "slug": "flocksafety"},
+
+    {"name": "PostHog", "slug": "posthog", "ats": "ashby"},
+    {"name": "ClickHouse", "slug": "clickhouse", "ats": "greenhouse"},
+    {"name": "Grafana Labs", "slug": "grafanalabs", "ats": "greenhouse"},
+    {"name": "LaunchDarkly", "slug": "launchdarkly", "ats": "greenhouse"},
+    {"name": "Fivetran", "slug": "fivetran", "ats": "greenhouse"},
+    {"name": "Hightouch", "slug": "hightouch"},
+    {"name": "Postman", "slug": "postman", "ats": "greenhouse"},
+    {"name": "Dataiku", "slug": "dataiku", "ats": "greenhouse"}
   ]
 }
