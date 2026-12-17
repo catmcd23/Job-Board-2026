@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:56+00:00",
+ "updated": "2026-12-17T06:59+00:00",
  "postings": [
   {
    "id": "ab-writer-c7d46df9-2186-4f5b-9bd1-f538a7517542",
@@ -162,46 +162,6 @@
    "new": false
   },
   {
-   "id": "gh-doordashusa-8491494",
-   "company": "DoorDash",
-   "status": "",
-   "title": "Senior Associate, Sales Strategy & Operations",
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8491494",
-   "category": "Deal Desk / GTM Ops",
-   "location": "San Francisco, CA; New York City, NY; Atlanta, GA; Chicago, IL; Denver, CO; Washington, D.C.; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA - Remote",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "$88K\u2013$130K",
-   "posted": "2026-12-16",
-   "age_days": 0,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 100,
-   "new": false
-  },
-  {
-   "id": "gh-doordashusa-8492200",
-   "company": "DoorDash",
-   "status": "",
-   "title": "Senior Manager, Dashpass Strategy & Operations, New Growth Bets",
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8492200",
-   "category": "Deal Desk / GTM Ops",
-   "location": "New York, NY",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "$170K\u2013$250K",
-   "posted": "2026-12-16",
-   "age_days": 0,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 100,
-   "new": false
-  },
-  {
    "id": "js-b0thX0N0d05KdW9SQ0k2Z0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFZwTVMxNGVIaHVkV293VG5aalkzaHNlazFoUVVabVFXWmZkbFZQYnpkU1pEUnlNbGRSVmtkNGRERlZYM0pTYTA1WU9HbzVZalpGV2tKaVFTMWhUR3d4U3pNeFREaDJaSFZIVDJ4SlJGbzFVa05LWTFST1JUbG1XR0ZHZHpOUE56bElhM05yVUZka2FrZENiM3BRWmpaUVR5MXhObTlLTjBkbldIcGtkM2N0WnpJM09HNFNGMmhVYTJwaFgyMW5RMDltYlRKeWIxQm5TakpEYVVFd0dpSkJTRTR3UlRkRlRWbDZRekpwV2pkdGFsQXdjVEJEZUMwNFJteFNPRVZyZDNCMzowZWI4MjAzOA",
    "company": "Zscaler",
    "status": "",
@@ -355,6 +315,46 @@
    "office_quote": "",
    "pay": "$91K\u2013$134K",
    "posted": "2026-12-15",
+   "age_days": 1,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 100,
+   "new": false
+  },
+  {
+   "id": "gh-doordashusa-8491494",
+   "company": "DoorDash",
+   "status": "",
+   "title": "Senior Associate, Sales Strategy & Operations",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8491494",
+   "category": "Deal Desk / GTM Ops",
+   "location": "San Francisco, CA; New York City, NY; Atlanta, GA; Chicago, IL; Denver, CO; Washington, D.C.; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA - Remote",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$88K\u2013$130K",
+   "posted": "2026-12-16",
+   "age_days": 1,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 100,
+   "new": false
+  },
+  {
+   "id": "gh-doordashusa-8492200",
+   "company": "DoorDash",
+   "status": "",
+   "title": "Senior Manager, Dashpass Strategy & Operations, New Growth Bets",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8492200",
+   "category": "Deal Desk / GTM Ops",
+   "location": "New York, NY",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$170K\u2013$250K",
+   "posted": "2026-12-16",
    "age_days": 1,
    "stale": false,
    "source": "Greenhouse",
@@ -899,7 +899,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-plaid-74e02aa0-abad-46e5-9280-53f0a3d82335",
@@ -934,26 +934,6 @@
    "office": "Hybrid (days not stated)",
    "office_quote": "",
    "pay": "$180K \u2013 $230K \u2022 Offers Equity",
-   "posted": "2026-12-10",
-   "age_days": 6,
-   "stale": false,
-   "source": "Ashby",
-   "score": 100,
-   "new": false
-  },
-  {
-   "id": "ab-claylabs-dce69d28-525b-4289-b019-bba204239b5e",
-   "company": "Clay",
-   "status": "",
-   "title": "Partner Manager, Solution Partners",
-   "url": "https://jobs.ashbyhq.com/claylabs/dce69d28-525b-4289-b019-bba204239b5e",
-   "category": "Partnerships / BD",
-   "location": "New York",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$174K \u2013 $247K \u2022 Offers Equity",
    "posted": "2026-12-10",
    "age_days": 6,
    "stale": false,
@@ -1162,6 +1142,26 @@
    "new": false
   },
   {
+   "id": "ab-claylabs-dce69d28-525b-4289-b019-bba204239b5e",
+   "company": "Clay",
+   "status": "",
+   "title": "Partner Manager, Solution Partners",
+   "url": "https://jobs.ashbyhq.com/claylabs/dce69d28-525b-4289-b019-bba204239b5e",
+   "category": "Partnerships / BD",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$174K \u2013 $247K \u2022 Offers Equity",
+   "posted": "2026-12-10",
+   "age_days": 7,
+   "stale": false,
+   "source": "Ashby",
+   "score": 100,
+   "new": false
+  },
+  {
    "id": "gh-robinhood-8469689",
    "company": "Robinhood",
    "status": "",
@@ -1362,26 +1362,6 @@
    "new": false
   },
   {
-   "id": "gh-okta-8488176",
-   "company": "Okta",
-   "status": "",
-   "title": "Strategic Account Executive",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176",
-   "category": "Enterprise AE",
-   "location": "Massachusetts Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-12-16",
-   "age_days": 0,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
    "id": "gh-okta-8496426",
    "company": "Okta",
    "status": "",
@@ -1478,46 +1458,6 @@
    "age_days": 0,
    "stale": false,
    "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
-   "id": "js-WFVUbGlfajdaY2VMWEF2dkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTk0VjBaSGMxRnVYMXAyUVRGcGIyTjVUaTFuYldsMGRqWlJlVWxsZVRRNWFVUlBORkZZWm5SbU9IbEZiVE10VWxFMWQxaFdWQzFaV2psU00xZE5ObXBGZWpkeE5HNWFWVGxtTkdaNGNHTmhRVTV2UzBSV1duaGhRVXBDTUhjdGVXRTFXVlZmUzJwb2RVWTFWakJXWjJkd1UyNDNYMnR3UWt4UFYzWndWM1ZrU0RWdldrY1NGMmhVYTJwaFgyMW5RMDltYlRKeWIxQm5TakpEYVVFd0dpSkJTRTR3UlRkSVdFRklWbVJ1VUROdVpuRTJTa3BMWkRnNU5rbDNXbkZNZDJsMzo2ZGNlYjEyYw",
-   "company": "Quest Diagnostics",
-   "status": "",
-   "title": "Healthcare Provider Account Executive",
-   "url": "https://www.theladders.com/job/healthcare-provider-account-executive-questdiagnostics-queens-village-ny_90339953",
-   "category": "Account Executive",
-   "location": "Queens, New York",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "$85K\u2013$110K",
-   "posted": "2026-12-16",
-   "age_days": 0,
-   "stale": false,
-   "source": "Web \u00b7 Ladders",
-   "score": 90,
-   "new": false
-  },
-  {
-   "id": "js-N3V0OXpnY2pqRFhneGdreEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkJhZG5FM2NtUnFTbGhTTlhsclIzVkdjR1ppZVhGd1ZrcHZRemx3V1hSQmNVNDJTbWhEU1RST1NtSjRlbFJsYlZwSlowSk5hemxUVkhkQldYazJNbFZZVVRaVGRreGxWM1JUU25sNVozVmhNWEZhVkU1WGIwMUNSMHBtYkhWdk9UWXRlVTR3TUVoZmVGY3RTMEUwVjBkbVkzaDBiVzF2ZG1JM2NuaENhVkpwVlhsWFNEa1NGMmxFYTJwaE4yMXNTazQzVURKeWIxQTBkRVJtYzBGRkdpSkJTRTR3UlRkRlVIWkNabmg1T0ZoaVMxUjVXVVYxTURWVk5scFlUR0pTZVdwbjphYTE1OTIwNA",
-   "company": "Seven Starling",
-   "status": "",
-   "title": "Practice Partnership Manager (New York)",
-   "url": "https://www.indeed.com/viewjob?jk=96d26af4992259dd",
-   "category": "Partnerships / BD",
-   "location": "Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-12-16",
-   "age_days": 0,
-   "stale": false,
-   "source": "Web \u00b7 Indeed",
    "score": 90,
    "new": false
   },
@@ -1682,26 +1622,6 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8235735003",
-   "company": "Fivetran",
-   "status": "",
-   "title": "Revenue Operations Manager",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8235735003",
-   "category": "Deal Desk / GTM Ops",
-   "location": "Remote, California, United States, AMER",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "$123K\u2013$147K",
-   "posted": "2026-12-15",
-   "age_days": 1,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
    "id": "gh-fivetran-8235731003",
    "company": "Fivetran",
    "status": "",
@@ -1714,6 +1634,26 @@
    "office": "Remote",
    "office_quote": "",
    "pay": "$115K\u2013$138K",
+   "posted": "2026-12-15",
+   "age_days": 1,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-fivetran-8235735003",
+   "company": "Fivetran",
+   "status": "",
+   "title": "Revenue Operations Manager",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8235735003",
+   "category": "Deal Desk / GTM Ops",
+   "location": "Remote, California, United States, AMER",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "$123K\u2013$147K",
    "posted": "2026-12-15",
    "age_days": 1,
    "stale": false,
@@ -1762,6 +1702,26 @@
    "new": false
   },
   {
+   "id": "gh-okta-8488176",
+   "company": "Okta",
+   "status": "",
+   "title": "Strategic Account Executive",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176",
+   "category": "Enterprise AE",
+   "location": "Massachusetts Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-12-16",
+   "age_days": 1,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
    "id": "gh-toast-8405968",
    "company": "Toast",
    "status": "",
@@ -1775,26 +1735,6 @@
    "office_quote": "",
    "pay": "$108K\u2013$173K",
    "posted": "2026-12-15",
-   "age_days": 1,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
-   "id": "gh-gitlab-8897559002",
-   "company": "GitLab",
-   "status": "",
-   "title": "Strategic Account Executive, Financial Services - US Central",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8897559002",
-   "category": "Enterprise AE",
-   "location": "Remote, United States",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "$114K\u2013$186K",
-   "posted": "2026-12-14",
    "age_days": 1,
    "stale": false,
    "source": "Greenhouse",
@@ -1838,6 +1778,46 @@
    "age_days": 1,
    "stale": false,
    "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "js-WFVUbGlfajdaY2VMWEF2dkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTk0VjBaSGMxRnVYMXAyUVRGcGIyTjVUaTFuYldsMGRqWlJlVWxsZVRRNWFVUlBORkZZWm5SbU9IbEZiVE10VWxFMWQxaFdWQzFaV2psU00xZE5ObXBGZWpkeE5HNWFWVGxtTkdaNGNHTmhRVTV2UzBSV1duaGhRVXBDTUhjdGVXRTFXVlZmUzJwb2RVWTFWakJXWjJkd1UyNDNYMnR3UWt4UFYzWndWM1ZrU0RWdldrY1NGMmhVYTJwaFgyMW5RMDltYlRKeWIxQm5TakpEYVVFd0dpSkJTRTR3UlRkSVdFRklWbVJ1VUROdVpuRTJTa3BMWkRnNU5rbDNXbkZNZDJsMzo2ZGNlYjEyYw",
+   "company": "Quest Diagnostics",
+   "status": "",
+   "title": "Healthcare Provider Account Executive",
+   "url": "https://www.theladders.com/job/healthcare-provider-account-executive-questdiagnostics-queens-village-ny_90339953",
+   "category": "Account Executive",
+   "location": "Queens, New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$85K\u2013$110K",
+   "posted": "2026-12-16",
+   "age_days": 1,
+   "stale": false,
+   "source": "Web \u00b7 Ladders",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "js-N3V0OXpnY2pqRFhneGdreEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkJhZG5FM2NtUnFTbGhTTlhsclIzVkdjR1ppZVhGd1ZrcHZRemx3V1hSQmNVNDJTbWhEU1RST1NtSjRlbFJsYlZwSlowSk5hemxUVkhkQldYazJNbFZZVVRaVGRreGxWM1JUU25sNVozVmhNWEZhVkU1WGIwMUNSMHBtYkhWdk9UWXRlVTR3TUVoZmVGY3RTMEUwVjBkbVkzaDBiVzF2ZG1JM2NuaENhVkpwVlhsWFNEa1NGMmxFYTJwaE4yMXNTazQzVURKeWIxQTBkRVJtYzBGRkdpSkJTRTR3UlRkRlVIWkNabmg1T0ZoaVMxUjVXVVYxTURWVk5scFlUR0pTZVdwbjphYTE1OTIwNA",
+   "company": "Seven Starling",
+   "status": "",
+   "title": "Practice Partnership Manager (New York)",
+   "url": "https://www.indeed.com/viewjob?jk=96d26af4992259dd",
+   "category": "Partnerships / BD",
+   "location": "Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-12-16",
+   "age_days": 1,
+   "stale": false,
+   "source": "Web \u00b7 Indeed",
    "score": 90,
    "new": false
   },
@@ -1894,6 +1874,26 @@
    "office": "Remote",
    "office_quote": "",
    "pay": "$224K\u2013$308K",
+   "posted": "2026-12-14",
+   "age_days": 2,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-gitlab-8897559002",
+   "company": "GitLab",
+   "status": "",
+   "title": "Strategic Account Executive, Financial Services - US Central",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8897559002",
+   "category": "Enterprise AE",
+   "location": "Remote, United States",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "$114K\u2013$186K",
    "posted": "2026-12-14",
    "age_days": 2,
    "stale": false,
@@ -2242,26 +2242,6 @@
    "new": false
   },
   {
-   "id": "gh-northbeam-4735685006",
-   "company": "Northbeam",
-   "status": "",
-   "title": "Account Executive",
-   "url": "https://job-boards.greenhouse.io/northbeam/jobs/4735685006",
-   "category": "Account Executive",
-   "location": "New York, NY",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "$120K\u2013$150K",
-   "posted": "2026-12-10",
-   "age_days": 5,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
    "id": "js-Y1FUSXVUOWt3S2JnRXplc0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalJJU0haWldWZFVXa2R0ZG5vd01YZDVaMDlFZG5samNsQTBaVzR5UjJGWFEySkVaa3RTTVc5RGExWnRSekZ2Y0dob1NVZHNSRk16V0RVMlNIQkpiSEp4U1U1NVIxZDVZV2RNV1VRNVpqbFlSSEp3YW5sMVRtRTRYemhMV0VsbVZXWm9SeTB0UlZCVlJWRjRkMWh3TFc5bUxUVllMWEJGVEZCNU0zcFRVQzFZTmprMVkzWVNGMmhVYTJwaFgyMW5RMDltYlRKeWIxQm5TakpEYVVFd0dpSkJTRTR3UlRkR1pXcG5iM2t5WXpORFNrTk9kV0ZwYW5GNlltdzJUazVpVnpWbjo2ZWRiYjRmMg",
    "company": "Hire With Jarvis - Lance Melendez",
    "status": "",
@@ -2398,26 +2378,6 @@
    "age_days": 6,
    "stale": false,
    "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
-   "id": "ab-plaid-cbcbf629-9386-4a05-898f-2b26bca33c1d",
-   "company": "Plaid",
-   "status": "",
-   "title": "Account Executive - Banking and Wealth, Territory Accounts",
-   "url": "https://jobs.ashbyhq.com/plaid/cbcbf629-9386-4a05-898f-2b26bca33c1d",
-   "category": "Account Executive",
-   "location": "New York City Office / Seattle Office / San Francisco HQ",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$240K \u2022 Offers Equity",
-   "posted": "2026-12-10",
-   "age_days": 6,
-   "stale": false,
-   "source": "Ashby",
    "score": 90,
    "new": false
   },
@@ -2582,6 +2542,26 @@
    "new": false
   },
   {
+   "id": "gh-northbeam-4735685006",
+   "company": "Northbeam",
+   "status": "",
+   "title": "Account Executive",
+   "url": "https://job-boards.greenhouse.io/northbeam/jobs/4735685006",
+   "category": "Account Executive",
+   "location": "New York, NY",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$120K\u2013$150K",
+   "posted": "2026-12-10",
+   "age_days": 6,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
    "id": "js-NkRmdWk4cEJsZm5YTmNxX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlpCTkRWblgyRmZSV2w1U0dOclJpMUNSV3hRYm14c2N6ZGxkVzVwWkc5d1QxUXRja05ZYkUwMmJuaHRUM294YW1sdVVVMWZTREUwYmxsNVYydG5WbW8yTmtGa2EyZEtjbXBSTWtoSllqaEhOMnQzU0RjNVZqZEJZVGhXYUVGMVkyOWhRWFpDUWtKRVZFa3pabmRUWm1oVk1uRlNNalY1TkZWUlQzVmtVbXRDWTFaWlkyd1NGMmhVYTJwaFgyMW5RMDltYlRKeWIxQm5TakpEYVVFd0dpSkJTRTR3UlRkRlNXVkxTbEEzVURkRmVWUnZUVlUxTkRrNU5qWkNTVFZLWXpsbjo3NzEyMDVkNA",
    "company": "Paramount",
    "status": "",
@@ -2675,6 +2655,26 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-12-09",
+   "age_days": 7,
+   "stale": false,
+   "source": "Ashby",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "ab-plaid-cbcbf629-9386-4a05-898f-2b26bca33c1d",
+   "company": "Plaid",
+   "status": "",
+   "title": "Account Executive - Banking and Wealth, Territory Accounts",
+   "url": "https://jobs.ashbyhq.com/plaid/cbcbf629-9386-4a05-898f-2b26bca33c1d",
+   "category": "Account Executive",
+   "location": "New York City Office / Seattle Office / San Francisco HQ",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$240K \u2022 Offers Equity",
+   "posted": "2026-12-10",
    "age_days": 7,
    "stale": false,
    "source": "Ashby",
@@ -2939,7 +2939,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-ec3d3b54-226c-450f-ac0a-842126d91309",
@@ -2956,26 +2956,6 @@
    "pay": "$180K \u2013 $247.5K \u2022 Offers Equity \u2022 Offers Bonus",
    "posted": "2026-12-06",
    "age_days": 10,
-   "stale": false,
-   "source": "Ashby",
-   "score": 90,
-   "new": false
-  },
-  {
-   "id": "ab-harvey-6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2",
-   "company": "Harvey",
-   "status": "Interviewing",
-   "title": "People Business Partner, Customer Success",
-   "url": "https://jobs.ashbyhq.com/harvey/6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2",
-   "category": "Partnerships / BD",
-   "location": "New York",
-   "tag": "NYC",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "- Ability to work from our New York or San Francisco office at least three days per week.",
-   "pay": "$132K \u2013 $181.5K \u2022 Offers Equity \u2022 Offers Bonus",
-   "posted": "2026-12-04",
-   "age_days": 12,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -3098,6 +3078,26 @@
    "age_days": 12,
    "stale": false,
    "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "ab-harvey-6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2",
+   "company": "Harvey",
+   "status": "Interviewing",
+   "title": "People Business Partner, Customer Success",
+   "url": "https://jobs.ashbyhq.com/harvey/6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2",
+   "category": "Partnerships / BD",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "- Ability to work from our New York or San Francisco office at least three days per week.",
+   "pay": "$132K \u2013 $181.5K \u2022 Offers Equity \u2022 Offers Bonus",
+   "posted": "2026-12-04",
+   "age_days": 13,
+   "stale": false,
+   "source": "Ashby",
    "score": 90,
    "new": false
   },
@@ -3259,7 +3259,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR369119",
@@ -3479,7 +3479,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-legora-ddbb7481-f5d5-497a-9956-2742da68fe2d",
@@ -3599,7 +3599,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-claylabs-72660287-4da2-4b23-8dcf-f5ce8a998e3b",
@@ -4042,26 +4042,6 @@
    "new": false
   },
   {
-   "id": "gh-okta-8401324",
-   "company": "Okta",
-   "status": "",
-   "title": "Senior SMB New Business Account Executive (East/Central)",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401324",
-   "category": "Founding / SMB AE",
-   "location": "Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$136K\u2013$204K",
-   "posted": "2026-11-18",
-   "age_days": 27,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
    "id": "gh-braze-8385843",
    "company": "Braze",
    "status": "",
@@ -4095,26 +4075,6 @@
    "office_quote": "We operate on a hybrid model with a minimum of two days per week at office locations.",
    "pay": "",
    "posted": "2026-11-19",
-   "age_days": 27,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
-   "id": "gh-pagerduty-6265913004",
-   "company": "PagerDuty",
-   "status": "",
-   "title": "Future Openings -  Enterprise Account Executive",
-   "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6265913004",
-   "category": "Enterprise AE",
-   "location": "Remote (USA - New York City, NY)",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-11-18",
    "age_days": 27,
    "stale": false,
    "source": "Greenhouse",
@@ -4234,6 +4194,46 @@
    "office": "3 days",
    "office_quote": "We expect employees to be in the office at least three days per week.",
    "pay": "$351K\u2013$419K",
+   "posted": "2026-11-18",
+   "age_days": 28,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-okta-8401324",
+   "company": "Okta",
+   "status": "",
+   "title": "Senior SMB New Business Account Executive (East/Central)",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401324",
+   "category": "Founding / SMB AE",
+   "location": "Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$136K\u2013$204K",
+   "posted": "2026-11-18",
+   "age_days": 28,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-pagerduty-6265913004",
+   "company": "PagerDuty",
+   "status": "",
+   "title": "Future Openings -  Enterprise Account Executive",
+   "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6265913004",
+   "category": "Enterprise AE",
+   "location": "Remote (USA - New York City, NY)",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "",
    "posted": "2026-11-18",
    "age_days": 28,
    "stale": false,
@@ -4522,26 +4522,6 @@
    "new": false
   },
   {
-   "id": "gh-doordashusa-8494203",
-   "company": "DoorDash",
-   "status": "",
-   "title": "Account Manager, CPG",
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494203",
-   "category": "Account Manager / Expansion",
-   "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "$137K\u2013$202K",
-   "posted": "2026-12-16",
-   "age_days": 0,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 85,
-   "new": false
-  },
-  {
    "id": "gh-doordashusa-8494738",
    "company": "DoorDash",
    "status": "",
@@ -4562,18 +4542,38 @@
    "new": false
   },
   {
-   "id": "gh-doordashusa-8487306",
+   "id": "gh-doordashusa-8494203",
    "company": "DoorDash",
    "status": "",
    "title": "Account Manager, CPG",
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487306",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494203",
    "category": "Account Manager / Expansion",
    "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
    "tag": "NYC",
    "office_days": null,
    "office": "Not stated",
    "office_quote": "",
-   "pay": "$114K\u2013$168K",
+   "pay": "$137K\u2013$202K",
+   "posted": "2026-12-16",
+   "age_days": 0,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 85,
+   "new": false
+  },
+  {
+   "id": "gh-doordashusa-8487804",
+   "company": "DoorDash",
+   "status": "",
+   "title": "Account Manager, CPG",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487804",
+   "category": "Account Manager / Expansion",
+   "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$137K\u2013$202K",
    "posted": "2026-12-15",
    "age_days": 1,
    "stale": false,
@@ -4622,18 +4622,18 @@
    "new": false
   },
   {
-   "id": "gh-doordashusa-8487768",
+   "id": "gh-doordashusa-8487306",
    "company": "DoorDash",
    "status": "",
    "title": "Account Manager, CPG",
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487768",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487306",
    "category": "Account Manager / Expansion",
    "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
    "tag": "NYC",
    "office_days": null,
    "office": "Not stated",
    "office_quote": "",
-   "pay": "$137K\u2013$202K",
+   "pay": "$114K\u2013$168K",
    "posted": "2026-12-15",
    "age_days": 1,
    "stale": false,
@@ -4642,11 +4642,11 @@
    "new": false
   },
   {
-   "id": "gh-doordashusa-8487804",
+   "id": "gh-doordashusa-8487768",
    "company": "DoorDash",
    "status": "",
    "title": "Account Manager, CPG",
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487804",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487768",
    "category": "Account Manager / Expansion",
    "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
    "tag": "NYC",
@@ -4779,7 +4779,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "js-ZTBUSGlKT25LdXpUX3VTakFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbE4xZW1KaVltWTRaV2MxYldwdGJHVnZUSGw1Ym04d1RHODNkRnBEUXpCT2VXeE5lVWRoUkRGSFNUTk9aMlp3Y1cxT2JrNWtTSGx0YW1JelVtMXdSbUZQUmpkalZEQlFORUpXY1MxWVFYZzRiRTAzVnpsa2Vtb3liM3AyVHpVemRFTlhORmg1Y2xjeldsRnhTRU51WTJWeWExVnhaM3BXZEVKQ09IWlRaRzFKU0ZsVVNXc1NGbXRFYTJwaE9GbFlOalo1ZURSM1gyVnBOM1puUW1jYUlrRklUakJGTjBWYVlVUnROVkJyZERGWGVqVkhSVTFrTVhodVZFVnRNRzFoVGxFOjNmNDZlNTJj",
@@ -5742,26 +5742,6 @@
    "new": false
   },
   {
-   "id": "ab-decagon-3c2c018f-5f77-49fc-b7cf-b88b0ad60f2e",
-   "company": "Decagon",
-   "status": "",
-   "title": "Strategic Account Director - S\u00e3o Paulo",
-   "url": "https://jobs.ashbyhq.com/decagon/3c2c018f-5f77-49fc-b7cf-b88b0ad60f2e",
-   "category": "Enterprise AE",
-   "location": "Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "R$1,036,000 \u2013 R$1,400,000 \u2022 Offers Equity \u2022 Offers Commission",
-   "posted": "2026-12-07",
-   "age_days": 9,
-   "stale": false,
-   "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "gh-databricks-8956726002",
    "company": "Databricks",
    "status": "",
@@ -5902,20 +5882,20 @@
    "new": false
   },
   {
-   "id": "ab-harvey-6656d86a-6ead-483b-9d61-599c249b22a8",
-   "company": "Harvey",
-   "status": "Interviewing",
-   "title": "People Business Partner, Customer Success",
-   "url": "https://jobs.ashbyhq.com/harvey/6656d86a-6ead-483b-9d61-599c249b22a8",
-   "category": "Partnerships / BD",
-   "location": "San Francisco",
+   "id": "ab-decagon-3c2c018f-5f77-49fc-b7cf-b88b0ad60f2e",
+   "company": "Decagon",
+   "status": "",
+   "title": "Strategic Account Director - S\u00e3o Paulo",
+   "url": "https://jobs.ashbyhq.com/decagon/3c2c018f-5f77-49fc-b7cf-b88b0ad60f2e",
+   "category": "Enterprise AE",
+   "location": "Remote",
    "tag": "Remote",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "- Ability to work from our New York or San Francisco office at least three days per week.",
-   "pay": "$132K \u2013 $181.5K \u2022 Offers Equity \u2022 Offers Bonus",
-   "posted": "2026-12-04",
-   "age_days": 12,
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "R$1,036,000 \u2013 R$1,400,000 \u2022 Offers Equity \u2022 Offers Commission",
+   "posted": "2026-12-07",
+   "age_days": 10,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -6062,6 +6042,26 @@
    "new": false
   },
   {
+   "id": "ab-harvey-6656d86a-6ead-483b-9d61-599c249b22a8",
+   "company": "Harvey",
+   "status": "Interviewing",
+   "title": "People Business Partner, Customer Success",
+   "url": "https://jobs.ashbyhq.com/harvey/6656d86a-6ead-483b-9d61-599c249b22a8",
+   "category": "Partnerships / BD",
+   "location": "San Francisco",
+   "tag": "Remote",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "- Ability to work from our New York or San Francisco office at least three days per week.",
+   "pay": "$132K \u2013 $181.5K \u2022 Offers Equity \u2022 Offers Bonus",
+   "posted": "2026-12-04",
+   "age_days": 13,
+   "stale": false,
+   "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
    "id": "ab-plaid-f32b0212-1da8-47f4-ae5a-7a66404d822c",
    "company": "Plaid",
    "status": "",
@@ -6074,26 +6074,6 @@
    "office": "Hybrid (days not stated)",
    "office_quote": "",
    "pay": "$266.4K \u2013 $360K \u2022 Offers Equity \u2022 Offers Commission",
-   "posted": "2026-12-03",
-   "age_days": 13,
-   "stale": false,
-   "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
-   "id": "ab-elevenlabs-24710bb7-62de-48d4-82c5-748c0d8aade2",
-   "company": "ElevenLabs",
-   "status": "",
-   "title": "GTM Enablement - Onboarding & Operations",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2",
-   "category": "Deal Desk / GTM Ops",
-   "location": "Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "This role is remote-first and ideally based on the East Coast of the US.",
-   "pay": "",
    "posted": "2026-12-03",
    "age_days": 13,
    "stale": false,
@@ -6182,26 +6162,6 @@
    "new": false
   },
   {
-   "id": "wd-salesforce-JR364476",
-   "company": "Salesforce",
-   "status": "",
-   "title": "Cloud Account Executive, SLED: Slack",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Cloud-Account-Executive--SLED--Slack_JR364476",
-   "category": "Account Executive",
-   "location": "New York - New York / Massachusetts - Remote / Massachusetts - Boston / Washington - Seattle / Connecticut - Remote / District of Columbia - Washington / Colorado - Denver / Georgia - Atlanta / California - San Francisco",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "On-site (days not stated)",
-   "office_quote": "",
-   "pay": "$155K\u2013$208K",
-   "posted": "2026-12-03",
-   "age_days": 14,
-   "stale": false,
-   "source": "Workday",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "ab-baseten-54aab67c-f5c5-492a-be4f-cbc27115eac8",
    "company": "Baseten",
    "status": "Applied",
@@ -6222,19 +6182,19 @@
    "new": false
   },
   {
-   "id": "ab-claylabs-2026914a-f098-4bfe-9d86-6537f56e4249",
-   "company": "Clay",
+   "id": "ab-elevenlabs-24710bb7-62de-48d4-82c5-748c0d8aade2",
+   "company": "ElevenLabs",
    "status": "",
-   "title": "Account Executive (GTME - Majors)",
-   "url": "https://jobs.ashbyhq.com/claylabs/2026914a-f098-4bfe-9d86-6537f56e4249",
-   "category": "Account Executive",
-   "location": "New York",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "On-site (days not stated)",
-   "office_quote": "",
-   "pay": "$300K \u2013 $350K \u2022 Offers Equity \u2022 Offers Commission",
-   "posted": "2026-12-02",
+   "title": "GTM Enablement - Onboarding & Operations",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2",
+   "category": "Deal Desk / GTM Ops",
+   "location": "Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "This role is remote-first and ideally based on the East Coast of the US.",
+   "pay": "",
+   "posted": "2026-12-03",
    "age_days": 14,
    "stale": false,
    "source": "Ashby",
@@ -6375,6 +6335,26 @@
    "office_quote": "",
    "pay": "$95K \u2013 $125K \u2022 Offers Equity \u2022 Multiple Ranges",
    "posted": "2026-12-01",
+   "age_days": 15,
+   "stale": false,
+   "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "ab-claylabs-2026914a-f098-4bfe-9d86-6537f56e4249",
+   "company": "Clay",
+   "status": "",
+   "title": "Account Executive (GTME - Majors)",
+   "url": "https://jobs.ashbyhq.com/claylabs/2026914a-f098-4bfe-9d86-6537f56e4249",
+   "category": "Account Executive",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "On-site (days not stated)",
+   "office_quote": "",
+   "pay": "$300K \u2013 $350K \u2022 Offers Equity \u2022 Offers Commission",
+   "posted": "2026-12-02",
    "age_days": 15,
    "stale": false,
    "source": "Ashby",
@@ -6722,13 +6702,13 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8214600003",
+   "id": "gh-fivetran-8214601003",
    "company": "Fivetran",
    "status": "",
    "title": "Manager, Technical Enablement",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
    "category": "Deal Desk / GTM Ops",
-   "location": "Remote, Texas, United States, AMER",
+   "location": "Remote, Colorado, United States, AMER",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -6742,13 +6722,13 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8214601003",
+   "id": "gh-fivetran-8214600003",
    "company": "Fivetran",
    "status": "",
    "title": "Manager, Technical Enablement",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
    "category": "Deal Desk / GTM Ops",
-   "location": "Remote, Colorado, United States, AMER",
+   "location": "Remote, Texas, United States, AMER",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -6915,26 +6895,6 @@
    "office_quote": "",
    "pay": "$175K\u2013$220K",
    "posted": "2026-11-20",
-   "age_days": 26,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
-   "id": "gh-discord-8945798002",
-   "company": "Discord",
-   "status": "",
-   "title": "Account Executive, Media & Entertainment",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
-   "category": "Account Executive",
-   "location": "Los Angeles Metropolitan Area or New York City Metropolitan Area",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "$272K\u2013$306K",
-   "posted": "2026-11-19",
    "age_days": 26,
    "stale": false,
    "source": "Greenhouse",
@@ -7182,6 +7142,26 @@
    "new": false
   },
   {
+   "id": "gh-discord-8945798002",
+   "company": "Discord",
+   "status": "",
+   "title": "Account Executive, Media & Entertainment",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+   "category": "Account Executive",
+   "location": "Los Angeles Metropolitan Area or New York City Metropolitan Area",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$272K\u2013$306K",
+   "posted": "2026-11-19",
+   "age_days": 27,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
    "id": "gh-databricks-8870726002",
    "company": "Databricks",
    "status": "",
@@ -7322,26 +7302,6 @@
    "new": false
   },
   {
-   "id": "ab-cohere-40060bf5-5fb1-4969-ba7b-da27ce4a9e38",
-   "company": "Cohere",
-   "status": "",
-   "title": "Strategic Account Executive - Manufacturing",
-   "url": "https://jobs.ashbyhq.com/cohere/40060bf5-5fb1-4969-ba7b-da27ce4a9e38",
-   "category": "Enterprise AE",
-   "location": "Houston / Austin / Dallas / San Antonio",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "$230K \u2013 $330K \u2022 Offers Equity",
-   "posted": "2026-11-17",
-   "age_days": 29,
-   "stale": false,
-   "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "gh-chainguard-4726738006",
    "company": "Chainguard",
    "status": "",
@@ -7378,6 +7338,26 @@
    "age_days": 29,
    "stale": false,
    "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "ab-cohere-40060bf5-5fb1-4969-ba7b-da27ce4a9e38",
+   "company": "Cohere",
+   "status": "",
+   "title": "Strategic Account Executive - Manufacturing",
+   "url": "https://jobs.ashbyhq.com/cohere/40060bf5-5fb1-4969-ba7b-da27ce4a9e38",
+   "category": "Enterprise AE",
+   "location": "Houston / Austin / Dallas / San Antonio",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "$230K \u2013 $330K \u2022 Offers Equity",
+   "posted": "2026-11-17",
+   "age_days": 30,
+   "stale": false,
+   "source": "Ashby",
    "score": 80,
    "new": false
   },
@@ -7459,7 +7439,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR365618",
@@ -7539,7 +7519,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-rogo-2df653fe-8ad2-4099-9c09-853bec311377",
@@ -7662,26 +7642,6 @@
    "new": false
   },
   {
-   "id": "ab-perplexity-be6ffac6-5d72-4768-9f88-d1231a710ec9",
-   "company": "Perplexity",
-   "status": "",
-   "title": "Deal Desk Lead",
-   "url": "https://jobs.ashbyhq.com/Perplexity/be6ffac6-5d72-4768-9f88-d1231a710ec9",
-   "category": "Deal Desk / GTM Ops",
-   "location": "San Francisco / Austin / New York City",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$200K \u2013 $250K \u2022 Offers Equity",
-   "posted": "2026-11-11",
-   "age_days": 35,
-   "stale": false,
-   "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "ab-iterable-43762090-6cd9-4057-b645-b1200293462f",
    "company": "Iterable",
    "status": "",
@@ -7718,6 +7678,26 @@
    "age_days": 36,
    "stale": false,
    "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "ab-perplexity-be6ffac6-5d72-4768-9f88-d1231a710ec9",
+   "company": "Perplexity",
+   "status": "",
+   "title": "Deal Desk Lead",
+   "url": "https://jobs.ashbyhq.com/Perplexity/be6ffac6-5d72-4768-9f88-d1231a710ec9",
+   "category": "Deal Desk / GTM Ops",
+   "location": "San Francisco / Austin / New York City",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$200K \u2013 $250K \u2022 Offers Equity",
+   "posted": "2026-11-11",
+   "age_days": 36,
+   "stale": false,
+   "source": "Ashby",
    "score": 80,
    "new": false
   },
@@ -7799,7 +7779,7 @@
    "stale": false,
    "source": "SmartRecruiters",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-239a5672-24da-4a1d-946f-f69bcaaef81b",
@@ -7939,7 +7919,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR367772",
@@ -8362,26 +8342,6 @@
    "new": false
   },
   {
-   "id": "ab-campfire-228891d2-815c-45f8-bffb-993b37cb4f76",
-   "company": "Campfire",
-   "status": "",
-   "title": "PE Partnerships Lead",
-   "url": "https://jobs.ashbyhq.com/campfire/228891d2-815c-45f8-bffb-993b37cb4f76",
-   "category": "Partnerships / BD",
-   "location": "New York",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "On-site (days not stated)",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-10-31",
-   "age_days": 46,
-   "stale": false,
-   "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "ab-lovable-74f7b6d2-4dcc-48f6-9d66-ae0531283720",
    "company": "Lovable",
    "status": "Applied",
@@ -8395,6 +8355,26 @@
    "office_quote": "",
    "pay": "$202K \u2013 $228K \u2022 Offers Equity",
    "posted": "2026-10-30",
+   "age_days": 47,
+   "stale": false,
+   "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "ab-campfire-228891d2-815c-45f8-bffb-993b37cb4f76",
+   "company": "Campfire",
+   "status": "",
+   "title": "PE Partnerships Lead",
+   "url": "https://jobs.ashbyhq.com/campfire/228891d2-815c-45f8-bffb-993b37cb4f76",
+   "category": "Partnerships / BD",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "On-site (days not stated)",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-10-31",
    "age_days": 47,
    "stale": false,
    "source": "Ashby",
@@ -8482,46 +8462,6 @@
    "new": false
   },
   {
-   "id": "gh-faire-8923085002",
-   "company": "Faire",
-   "status": "",
-   "title": "Strategy & Operations Senior Lead",
-   "url": "https://boards.greenhouse.io/faire/jobs/8923085002?gh_jid=8923085002",
-   "category": "Deal Desk / GTM Ops",
-   "location": "New York City, NY; San Francisco, CA",
-   "tag": "NYC",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "Hybrid Faire employees currently go into the office 3 days per week on Tuesdays, Thursdays, and a third flex day of their choosing (Monday, Wednesday, or Friday).",
-   "pay": "$197K\u2013$271K",
-   "posted": "2026-10-29",
-   "age_days": 48,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
-   "id": "gh-alphasense-8920908002",
-   "company": "AlphaSense",
-   "status": "",
-   "title": "Enterprise Account Executive, Corporate Finance",
-   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8920908002",
-   "category": "Enterprise AE",
-   "location": "New York, New York, United States",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "$105K\u2013$140K",
-   "posted": "2026-10-27",
-   "age_days": 49,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "gh-figma-6235320004",
    "company": "Figma",
    "status": "",
@@ -8555,6 +8495,26 @@
    "office_quote": "",
    "pay": "$291K\u2013$401K",
    "posted": "2026-10-28",
+   "age_days": 49,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "gh-faire-8923085002",
+   "company": "Faire",
+   "status": "",
+   "title": "Strategy & Operations Senior Lead",
+   "url": "https://boards.greenhouse.io/faire/jobs/8923085002?gh_jid=8923085002",
+   "category": "Deal Desk / GTM Ops",
+   "location": "New York City, NY; San Francisco, CA",
+   "tag": "NYC",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "Hybrid Faire employees currently go into the office 3 days per week on Tuesdays, Thursdays, and a third flex day of their choosing (Monday, Wednesday, or Friday).",
+   "pay": "$197K\u2013$271K",
+   "posted": "2026-10-29",
    "age_days": 49,
    "stale": false,
    "source": "Greenhouse",
@@ -8618,6 +8578,26 @@
    "age_days": 50,
    "stale": false,
    "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "gh-alphasense-8920908002",
+   "company": "AlphaSense",
+   "status": "",
+   "title": "Enterprise Account Executive, Corporate Finance",
+   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8920908002",
+   "category": "Enterprise AE",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$105K\u2013$140K",
+   "posted": "2026-10-27",
+   "age_days": 50,
+   "stale": false,
+   "source": "Greenhouse",
    "score": 80,
    "new": false
   },
@@ -8839,7 +8819,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-tripactions-8311087",
@@ -8982,26 +8962,6 @@
    "new": false
   },
   {
-   "id": "ab-elevenlabs-b89ff518-824e-4736-a4c7-c68ea3b6b62f",
-   "company": "ElevenLabs",
-   "status": "",
-   "title": "Account Executive - Digital Natives - Strategic",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/b89ff518-824e-4736-a4c7-c68ea3b6b62f",
-   "category": "Enterprise AE",
-   "location": "United States / New York / San Francisco",
-   "tag": "NYC",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-10-16",
-   "age_days": 61,
-   "stale": false,
-   "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "ab-eliseai-5905dd79-717e-47ce-8888-90a4db4a41ca",
    "company": "EliseAI",
    "status": "",
@@ -9082,26 +9042,6 @@
    "new": false
   },
   {
-   "id": "ab-baseten-e3677df5-97b8-4a90-8ed8-135742c675f6",
-   "company": "Baseten",
-   "status": "Applied",
-   "title": "Partner Enablement Manager",
-   "url": "https://jobs.ashbyhq.com/baseten/e3677df5-97b8-4a90-8ed8-135742c675f6",
-   "category": "Deal Desk / GTM Ops",
-   "location": "San Francisco / New York",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$200K \u2013 $250K \u2022 Offers Equity",
-   "posted": "2026-10-15",
-   "age_days": 62,
-   "stale": false,
-   "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "ab-plaid-c13f8cf4-4ac7-404b-a8d9-7787dc82a89a",
    "company": "Plaid",
    "status": "",
@@ -9115,6 +9055,26 @@
    "office_quote": "",
    "pay": "$135,192 \u2013 $196,800 \u2022 Offers Equity",
    "posted": "2026-10-15",
+   "age_days": 62,
+   "stale": false,
+   "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "ab-elevenlabs-b89ff518-824e-4736-a4c7-c68ea3b6b62f",
+   "company": "ElevenLabs",
+   "status": "",
+   "title": "Account Executive - Digital Natives - Strategic",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/b89ff518-824e-4736-a4c7-c68ea3b6b62f",
+   "category": "Enterprise AE",
+   "location": "United States / New York / San Francisco",
+   "tag": "NYC",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-10-16",
    "age_days": 62,
    "stale": false,
    "source": "Ashby",
@@ -9202,6 +9162,26 @@
    "new": false
   },
   {
+   "id": "ab-baseten-e3677df5-97b8-4a90-8ed8-135742c675f6",
+   "company": "Baseten",
+   "status": "Applied",
+   "title": "Partner Enablement Manager",
+   "url": "https://jobs.ashbyhq.com/baseten/e3677df5-97b8-4a90-8ed8-135742c675f6",
+   "category": "Deal Desk / GTM Ops",
+   "location": "San Francisco / New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$200K \u2013 $250K \u2022 Offers Equity",
+   "posted": "2026-10-15",
+   "age_days": 63,
+   "stale": false,
+   "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
    "id": "ab-elevenlabs-062dba92-e25b-47ee-b119-aeca540f515f",
    "company": "ElevenLabs",
    "status": "",
@@ -9235,7 +9215,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-10-13",
-   "age_days": 63,
+   "age_days": 64,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -9259,7 +9239,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-plaid-6a872dae-0b58-40b0-bdf8-22e18c5d346f",
@@ -9562,26 +9542,6 @@
    "new": false
   },
   {
-   "id": "gh-databricks-8821953002",
-   "company": "Databricks",
-   "status": "",
-   "title": "Sr. AI Operations Specialist \u2014 Sales Operations",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8821953002",
-   "category": "Deal Desk / GTM Ops",
-   "location": "New York; San Francisco, California; USCA",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "$125K\u2013$171K",
-   "posted": "2026-10-02",
-   "age_days": 75,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "gh-thetradedesk-5255434007",
    "company": "The Trade Desk",
    "status": "",
@@ -9599,7 +9559,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-thetradedesk-5255380007",
@@ -9619,7 +9579,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-92918808-126e-425d-b4a7-023a9525afd2",
@@ -9659,7 +9619,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-b6cc0e6c-9476-4b4e-8d4f-68e0255e05d4",
@@ -9859,7 +9819,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-alphasense-8826885002",
@@ -10119,7 +10079,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-gitlab-8950024002",
@@ -10175,7 +10135,7 @@
    "office_quote": "",
    "pay": "$240K \u2013 $260K",
    "posted": "2026-11-24",
-   "age_days": 22,
+   "age_days": 23,
    "stale": false,
    "source": "Ashby",
    "score": 70,
@@ -10279,7 +10239,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-vanta-ffc75064-fbdc-4cd1-bf0e-a4ace20dce81",
@@ -10338,26 +10298,6 @@
    "age_days": 33,
    "stale": false,
    "source": "Greenhouse",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "ab-hex-88cd1ddd-a21b-41a0-843e-12862ff75d04",
-   "company": "Hex",
-   "status": "",
-   "title": "People Partner Lead",
-   "url": "https://jobs.ashbyhq.com/hex/88cd1ddd-a21b-41a0-843e-12862ff75d04",
-   "category": "Partnerships / BD",
-   "location": "San Francisco",
-   "tag": "Remote",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$191K \u2013 $239.5K \u2022 Offers Equity",
-   "posted": "2026-11-13",
-   "age_days": 33,
-   "stale": false,
-   "source": "Ashby",
    "score": 70,
    "new": false
   },
@@ -10462,6 +10402,26 @@
    "new": false
   },
   {
+   "id": "ab-hex-88cd1ddd-a21b-41a0-843e-12862ff75d04",
+   "company": "Hex",
+   "status": "",
+   "title": "People Partner Lead",
+   "url": "https://jobs.ashbyhq.com/hex/88cd1ddd-a21b-41a0-843e-12862ff75d04",
+   "category": "Partnerships / BD",
+   "location": "San Francisco",
+   "tag": "Remote",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$191K \u2013 $239.5K \u2022 Offers Equity",
+   "posted": "2026-11-13",
+   "age_days": 34,
+   "stale": false,
+   "source": "Ashby",
+   "score": 70,
+   "new": false
+  },
+  {
    "id": "ab-temporal-41c539a1-6ba5-41ad-925d-f2f2579b2acf",
    "company": "Temporal",
    "status": "",
@@ -10519,7 +10479,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-alphasense-8934007002",
@@ -10759,7 +10719,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-supabase-090aa2a7-e0ee-49a6-837e-6817147d2d31",
@@ -11559,7 +11519,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-nooks-c1de77fc-cedf-4b7f-910f-14d6d0ec0fd3",
@@ -11762,26 +11722,6 @@
    "new": false
   },
   {
-   "id": "gh-mercury-6220946004",
-   "company": "Mercury",
-   "status": "",
-   "title": "Senior Account Executive - Credit & Lending Products",
-   "url": "https://job-boards.greenhouse.io/mercury/jobs/6220946004",
-   "category": "Account Executive",
-   "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "$169K\u2013$212K",
-   "posted": "2026-10-16",
-   "age_days": 60,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 70,
-   "new": false
-  },
-  {
    "id": "ab-1password-883a6d5f-95de-43fa-9fdc-b0608ed6a7a5",
    "company": "1Password",
    "status": "",
@@ -11798,6 +11738,26 @@
    "age_days": 60,
    "stale": false,
    "source": "Ashby",
+   "score": 70,
+   "new": false
+  },
+  {
+   "id": "gh-mercury-6220946004",
+   "company": "Mercury",
+   "status": "",
+   "title": "Senior Account Executive - Credit & Lending Products",
+   "url": "https://job-boards.greenhouse.io/mercury/jobs/6220946004",
+   "category": "Account Executive",
+   "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$169K\u2013$212K",
+   "posted": "2026-10-16",
+   "age_days": 61,
+   "stale": false,
+   "source": "Greenhouse",
    "score": 70,
    "new": false
   },
@@ -12139,7 +12099,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-3240924a-de11-45c5-aabe-980474f8b0a8",
@@ -12239,7 +12199,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-toast-8250182",
@@ -12435,7 +12395,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-09-25",
-   "age_days": 82,
+   "age_days": 83,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -12479,7 +12439,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-gomotive-8502748002",
@@ -12498,26 +12458,6 @@
    "age_days": 84,
    "stale": false,
    "source": "Greenhouse",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "ab-numeric-bb1e6e52-c4cb-4ea8-a1a1-63fa16fea268",
-   "company": "Numeric",
-   "status": "",
-   "title": "Account Executive",
-   "url": "https://jobs.ashbyhq.com/numeric/bb1e6e52-c4cb-4ea8-a1a1-63fa16fea268",
-   "category": "Account Executive",
-   "location": "San Francisco / New York",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "On-site (days not stated)",
-   "office_quote": "",
-   "pay": "$200K \u2013 $300K \u2022 Offers Equity",
-   "posted": "2026-09-23",
-   "age_days": 84,
-   "stale": false,
-   "source": "Ashby",
    "score": 70,
    "new": false
   },
@@ -12558,6 +12498,26 @@
    "age_days": 84,
    "stale": false,
    "source": "Greenhouse",
+   "score": 70,
+   "new": false
+  },
+  {
+   "id": "ab-numeric-bb1e6e52-c4cb-4ea8-a1a1-63fa16fea268",
+   "company": "Numeric",
+   "status": "",
+   "title": "Account Executive",
+   "url": "https://jobs.ashbyhq.com/numeric/bb1e6e52-c4cb-4ea8-a1a1-63fa16fea268",
+   "category": "Account Executive",
+   "location": "San Francisco / New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "On-site (days not stated)",
+   "office_quote": "",
+   "pay": "$200K \u2013 $300K \u2022 Offers Equity",
+   "posted": "2026-09-23",
+   "age_days": 85,
+   "stale": false,
+   "source": "Ashby",
    "score": 70,
    "new": false
   },
@@ -12615,7 +12575,7 @@
    "office_quote": "",
    "pay": "$144K\u2013$198K",
    "posted": "2026-09-18",
-   "age_days": 88,
+   "age_days": 89,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -12759,7 +12719,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 65,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-twilio-8384556",
@@ -12999,7 +12959,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 60,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-supabase-9a48e441-16c8-488d-a056-0e132f09d65d",
@@ -13319,7 +13279,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 55,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-twilio-8350197",
@@ -13959,7 +13919,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-later-8738715002",
@@ -13979,7 +13939,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-f5ffe1fb-ac50-41ee-ae45-db8b278aba5a",
@@ -14202,26 +14162,6 @@
    "new": false
   },
   {
-   "id": "ab-rillet-7685bbbd-25ad-425f-a4fe-9e856359a2cc",
-   "company": "Rillet",
-   "status": "",
-   "title": "Business Development Representative",
-   "url": "https://jobs.ashbyhq.com/rillet/7685bbbd-25ad-425f-a4fe-9e856359a2cc",
-   "category": "Partnerships / BD",
-   "location": "San Francisco / New York City / Chicago",
-   "tag": "NYC",
-   "office_days": 2,
-   "office": "2 days",
-   "office_quote": "Team members work in-office Tuesdays and Thursdays, plus one additional flexible day.",
-   "pay": "$75K \u2013 $100K \u2022 Offers Equity \u2022 Multiple Ranges",
-   "posted": "2026-08-03",
-   "age_days": 135,
-   "stale": true,
-   "source": "Ashby",
-   "score": 50,
-   "new": false
-  },
-  {
    "id": "ab-rogo-0c016b7d-348a-4574-8698-6a4c354f9fed",
    "company": "Rogo",
    "status": "",
@@ -14256,6 +14196,26 @@
    "pay": "$100K \u2013 $125K \u2022 Offers Equity \u2022 $200,000-$250,000 OTE; uncapped commission",
    "posted": "2026-08-03",
    "age_days": 135,
+   "stale": true,
+   "source": "Ashby",
+   "score": 50,
+   "new": false
+  },
+  {
+   "id": "ab-rillet-7685bbbd-25ad-425f-a4fe-9e856359a2cc",
+   "company": "Rillet",
+   "status": "",
+   "title": "Business Development Representative",
+   "url": "https://jobs.ashbyhq.com/rillet/7685bbbd-25ad-425f-a4fe-9e856359a2cc",
+   "category": "Partnerships / BD",
+   "location": "San Francisco / New York City / Chicago",
+   "tag": "NYC",
+   "office_days": 2,
+   "office": "2 days",
+   "office_quote": "Team members work in-office Tuesdays and Thursdays, plus one additional flexible day.",
+   "pay": "$75K \u2013 $100K \u2022 Offers Equity \u2022 Multiple Ranges",
+   "posted": "2026-08-03",
+   "age_days": 136,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -14419,7 +14379,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-9fe1324c-8eeb-4138-ab85-f4d75968e48a",
@@ -14455,7 +14415,7 @@
    "office_quote": "",
    "pay": "$205K \u2013 $250K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-16",
-   "age_days": 153,
+   "age_days": 154,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -14479,7 +14439,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-spade-6297ade8-b25d-4b9f-8c53-6654849f14e8",
@@ -14715,27 +14675,7 @@
    "office_quote": "This is an in-office role, which means the expectation is that you would come to the office 5 days a week.",
    "pay": "",
    "posted": "2026-06-10",
-   "age_days": 189,
-   "stale": true,
-   "source": "Greenhouse",
-   "score": 50,
-   "new": false
-  },
-  {
-   "id": "gh-sigmacomputing-7767890003",
-   "company": "Sigma Computing",
-   "status": "",
-   "title": "Growth Enterprise Account Executive (NYC)",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7767890003",
-   "category": "Enterprise AE",
-   "location": "New York City, NY",
-   "tag": "NYC",
-   "office_days": 4,
-   "office": "4 days",
-   "office_quote": "It is not a remote position\u2014you will be in the office four days a week, working side by side with some of the best in the industry.",
-   "pay": "",
-   "posted": "2026-06-10",
-   "age_days": 189,
+   "age_days": 190,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -14775,6 +14715,26 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-06-09",
+   "age_days": 190,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 50,
+   "new": false
+  },
+  {
+   "id": "gh-sigmacomputing-7767890003",
+   "company": "Sigma Computing",
+   "status": "",
+   "title": "Growth Enterprise Account Executive (NYC)",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7767890003",
+   "category": "Enterprise AE",
+   "location": "New York City, NY",
+   "tag": "NYC",
+   "office_days": 4,
+   "office": "4 days",
+   "office_quote": "It is not a remote position\u2014you will be in the office four days a week, working side by side with some of the best in the industry.",
+   "pay": "",
+   "posted": "2026-06-10",
    "age_days": 190,
    "stale": true,
    "source": "Greenhouse",
@@ -15039,7 +14999,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-tripactions-7744146",
@@ -15615,7 +15575,7 @@
    "office_quote": "",
    "pay": "$105K\u2013$140K",
    "posted": "2025-05-28",
-   "age_days": 567,
+   "age_days": 568,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -15675,7 +15635,7 @@
    "office_quote": "This role will be hybrid (1-2 days per week in office) based out of either our San Francisco or NYC office.",
    "pay": "$180K \u2022 Offers Equity",
    "posted": "2024-08-21",
-   "age_days": 847,
+   "age_days": 848,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -15715,7 +15675,7 @@
    "office_quote": "",
    "pay": "$320K \u2022 Offers Equity",
    "posted": "2024-05-01",
-   "age_days": 959,
+   "age_days": 960,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -15922,26 +15882,6 @@
    "new": false
   },
   {
-   "id": "gh-databricks-8792458002",
-   "company": "Databricks",
-   "status": "",
-   "title": "GTM Strategy Manager",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8792458002",
-   "category": "Deal Desk / GTM Ops",
-   "location": "Remote - California; San Francisco, California; USCA",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "$162K\u2013$223K",
-   "posted": "2026-09-14",
-   "age_days": 93,
-   "stale": true,
-   "source": "Greenhouse",
-   "score": 40,
-   "new": false
-  },
-  {
    "id": "lv-canarytechnologies-743dd1b0-9b50-4efb-b96d-2528de1864d6",
    "company": "Canary Technologies",
    "status": "",
@@ -16119,7 +16059,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-braze-8180534",
@@ -16322,26 +16262,6 @@
    "new": false
   },
   {
-   "id": "gh-affirm-7860703003",
-   "company": "Affirm",
-   "status": "",
-   "title": "Operations Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860703003",
-   "category": "Deal Desk / GTM Ops",
-   "location": "Remote US",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "Remote-first with flexibility built in",
-   "pay": "$130K\u2013$180K",
-   "posted": "2026-08-24",
-   "age_days": 113,
-   "stale": true,
-   "source": "Greenhouse",
-   "score": 40,
-   "new": false
-  },
-  {
    "id": "ab-clickhouse-cdca3956-daa8-4d45-a5ea-c599924b7e2f",
    "company": "ClickHouse",
    "status": "",
@@ -16374,6 +16294,26 @@
    "office": "Remote",
    "office_quote": "",
    "pay": "$143K\u2013$225K",
+   "posted": "2026-08-24",
+   "age_days": 114,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 40,
+   "new": false
+  },
+  {
+   "id": "gh-affirm-7860703003",
+   "company": "Affirm",
+   "status": "",
+   "title": "Operations Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860703003",
+   "category": "Deal Desk / GTM Ops",
+   "location": "Remote US",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "Remote-first with flexibility built in",
+   "pay": "$130K\u2013$180K",
    "posted": "2026-08-24",
    "age_days": 114,
    "stale": true,
@@ -16735,7 +16675,7 @@
    "office_quote": "Office-based team members work in person Tuesdays and Thursdays, plus one additional flexible day.",
    "pay": "$200K \u2013 $280K \u2022 Offers Equity \u2022 Multiple Ranges",
    "posted": "2026-07-24",
-   "age_days": 145,
+   "age_days": 146,
    "stale": true,
    "source": "Ashby",
    "score": 40,
@@ -16799,7 +16739,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-databricks-8626215002",
@@ -17439,7 +17379,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-sanity-2a3c282b-21f0-475b-8115-525275a209a4",
@@ -17459,7 +17399,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-notion-b21fef72-4864-4a3e-a627-91557a0f8a36",
@@ -17655,7 +17595,7 @@
    "office_quote": "",
    "pay": "$114K \u2013 $155K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-02-07",
-   "age_days": 312,
+   "age_days": 313,
    "stale": true,
    "source": "Ashby",
    "score": 40,
@@ -17999,7 +17939,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-baseten-0d1f68d4-ee6c-4b5f-9ef9-21a2dabbc152",
@@ -18039,7 +17979,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-carta-6359143003",
@@ -18079,7 +18019,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-869f8f33-87dd-4d34-b515-010d6078089a",
@@ -18115,7 +18055,7 @@
    "office_quote": "",
    "pay": "$340K \u2013 $370K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2024-11-12",
-   "age_days": 764,
+   "age_days": 765,
    "stale": true,
    "source": "Ashby",
    "score": 40,
@@ -18319,7 +18259,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 35,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-7612643",
@@ -18359,7 +18299,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 35,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-temporal-5858d6cf-1445-4a03-b057-a9c8526f6d48",
@@ -18475,7 +18415,7 @@
    "office_quote": "",
    "pay": "$230K \u2013 $330K",
    "posted": "2026-07-27",
-   "age_days": 142,
+   "age_days": 143,
    "stale": true,
    "source": "Ashby",
    "score": 30,
@@ -18595,7 +18535,7 @@
    "office_quote": "",
    "pay": "$70K \u2013 $120K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-02-06",
-   "age_days": 313,
+   "age_days": 314,
    "stale": true,
    "source": "Ashby",
    "score": 30,
@@ -18639,7 +18579,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 30,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-pagerduty-6186857004",
@@ -18753,7 +18693,7 @@
    "company": "6sense",
    "ats": "Greenhouse",
    "slug": "6sense",
-   "open_roles": 39
+   "open_roles": 38
   },
   {
    "company": "Affirm",
@@ -18765,7 +18705,7 @@
    "company": "Airbnb",
    "ats": "Greenhouse",
    "slug": "airbnb",
-   "open_roles": 177
+   "open_roles": 176
   },
   {
    "company": "Airship",
@@ -18807,7 +18747,7 @@
    "company": "Amplitude",
    "ats": "Ashby",
    "slug": "amplitude",
-   "open_roles": 50
+   "open_roles": 51
   },
   {
    "company": "Arcadia",
@@ -18933,7 +18873,7 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 128
+   "open_roles": 127
   },
   {
    "company": "Coinbase",
@@ -18957,7 +18897,7 @@
    "company": "Contentful",
    "ats": "Greenhouse",
    "slug": "contentful",
-   "open_roles": 46
+   "open_roles": 45
   },
   {
    "company": "CreatorIQ",
@@ -18987,7 +18927,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 779
+   "open_roles": 772
   },
   {
    "company": "Dataiku",
@@ -19023,7 +18963,7 @@
    "company": "DoorDash",
    "ats": "Greenhouse",
    "slug": "doordashusa",
-   "open_roles": 396
+   "open_roles": 397
   },
   {
    "company": "Drata",
@@ -19071,19 +19011,19 @@
    "company": "Fivetran",
    "ats": "Greenhouse",
    "slug": "fivetran",
-   "open_roles": 172
+   "open_roles": 174
   },
   {
    "company": "Flexport",
    "ats": "Greenhouse",
    "slug": "flexport",
-   "open_roles": 229
+   "open_roles": 230
   },
   {
    "company": "Gainsight",
    "ats": "Ashby",
    "slug": "gainsight",
-   "open_roles": 22
+   "open_roles": 27
   },
   {
    "company": "GitLab",
@@ -19131,7 +19071,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 334
+   "open_roles": 333
   },
   {
    "company": "Hex",
@@ -19185,7 +19125,7 @@
    "company": "Klaviyo",
    "ats": "Greenhouse",
    "slug": "klaviyo",
-   "open_roles": 132
+   "open_roles": 133
   },
   {
    "company": "Kombo",
@@ -19215,7 +19155,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 331
+   "open_roles": 330
   },
   {
    "company": "Linear",
@@ -19263,7 +19203,7 @@
    "company": "Mixpanel",
    "ats": "Greenhouse",
    "slug": "mixpanel",
-   "open_roles": 38
+   "open_roles": 37
   },
   {
    "company": "Modern Treasury",
@@ -19275,7 +19215,7 @@
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 178
+   "open_roles": 179
   },
   {
    "company": "Movable Ink",
@@ -19293,7 +19233,7 @@
    "company": "Narvar",
    "ats": "Greenhouse",
    "slug": "narvar",
-   "open_roles": 7
+   "open_roles": 5
   },
   {
    "company": "Navan",
@@ -19335,7 +19275,7 @@
    "company": "Okta",
    "ats": "Greenhouse",
    "slug": "okta",
-   "open_roles": 338
+   "open_roles": 337
   },
   {
    "company": "Optimizely",
@@ -19629,13 +19569,13 @@
    "company": "Toast",
    "ats": "Greenhouse",
    "slug": "toast",
-   "open_roles": 305
+   "open_roles": 304
   },
   {
    "company": "Twilio",
    "ats": "Greenhouse",
    "slug": "twilio",
-   "open_roles": 104
+   "open_roles": 105
   },
   {
    "company": "Typeface",
@@ -19695,7 +19635,7 @@
    "company": "ZoomInfo",
    "ats": "Greenhouse",
    "slug": "zoominfo",
-   "open_roles": 76
+   "open_roles": 77
   }
  ],
  "missing": [
