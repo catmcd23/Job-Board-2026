@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:09+00:00",
+ "updated": "2026-12-17T01:19+00:00",
  "postings": [
   {
    "id": "ab-writer-c7d46df9-2186-4f5b-9bd1-f538a7517542",
@@ -239,7 +239,7 @@
    "stale": false,
    "source": "Workday",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR372469",
@@ -259,7 +259,7 @@
    "stale": false,
    "source": "Workday",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR359834",
@@ -279,7 +279,7 @@
    "stale": false,
    "source": "Workday",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-legora-429011d1-ae17-46a4-8b6a-dff2e2eb383f",
@@ -419,7 +419,7 @@
    "stale": false,
    "source": "Workday",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-7ff38370-865b-4c0a-802f-235bd87a74c3",
@@ -619,7 +619,7 @@
    "stale": false,
    "source": "Workday",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-tripactions-8468672",
@@ -902,26 +902,6 @@
    "new": false
   },
   {
-   "id": "gh-okta-8496426",
-   "company": "Okta",
-   "status": "",
-   "title": "Strategic Account Executive",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8496426",
-   "category": "Enterprise AE",
-   "location": "Florida Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "$320K\u2013$440K",
-   "posted": "2026-12-16",
-   "age_days": 0,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
    "id": "gh-okta-8488176",
    "company": "Okta",
    "status": "",
@@ -934,6 +914,26 @@
    "office": "Remote",
    "office_quote": "",
    "pay": "",
+   "posted": "2026-12-16",
+   "age_days": 0,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-okta-8496426",
+   "company": "Okta",
+   "status": "",
+   "title": "Strategic Account Executive",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8496426",
+   "category": "Enterprise AE",
+   "location": "Florida Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "$320K\u2013$440K",
    "posted": "2026-12-16",
    "age_days": 0,
    "stale": false,
@@ -1239,7 +1239,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-elevenlabs-71b1f886-593a-43a3-86db-1ab8e2a83496",
@@ -1319,7 +1319,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-alphasense-8977824002",
@@ -1639,7 +1639,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-f4ee0ed6-e759-4f38-8e61-0831bccfaadd",
@@ -1699,7 +1699,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-lovable-3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66",
@@ -2139,7 +2139,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR369892-1",
@@ -2159,7 +2159,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-d4552643-aff7-4a96-b837-e49d5f97ed76",
@@ -2659,7 +2659,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR332958-1",
@@ -2679,7 +2679,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR332964",
@@ -2699,7 +2699,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR332959",
@@ -2719,7 +2719,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR293196",
@@ -2739,7 +2739,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-d1132fc6-8da7-48df-93f9-fef31c68dc7f",
@@ -2979,7 +2979,7 @@
    "stale": false,
    "source": "Workday",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-legora-bb3c65cf-a83f-43e9-a913-e9eaf07ed5aa",
@@ -3379,7 +3379,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-toast-8487452",
@@ -3859,7 +3859,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR361783",
@@ -3879,7 +3879,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-103d8c64-50df-46d9-b7e0-a82fedd6493a",
@@ -3919,7 +3919,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-77d6a3d7-8704-4cd6-8d00-cdb269575c34",
@@ -4599,7 +4599,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-baseten-54aab67c-f5c5-492a-be4f-cbc27115eac8",
@@ -4739,7 +4739,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-tripactions-8301939",
@@ -4839,7 +4839,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-twilio-8411656",
@@ -5059,7 +5059,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-gomotive-8938633002",
@@ -5122,13 +5122,13 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8214601003",
+   "id": "gh-fivetran-8214600003",
    "company": "Fivetran",
    "status": "",
    "title": "Manager, Technical Enablement",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
    "category": "Deal Desk / GTM Ops",
-   "location": "Remote, Colorado, United States, AMER",
+   "location": "Remote, Texas, United States, AMER",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -5142,13 +5142,13 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8214600003",
+   "id": "gh-fivetran-8214601003",
    "company": "Fivetran",
    "status": "",
    "title": "Manager, Technical Enablement",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
    "category": "Deal Desk / GTM Ops",
-   "location": "Remote, Texas, United States, AMER",
+   "location": "Remote, Colorado, United States, AMER",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -5199,7 +5199,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-gomotive-8949125002",
@@ -5222,13 +5222,13 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8211025003",
+   "id": "gh-fivetran-8210997003",
    "company": "Fivetran",
    "status": "",
    "title": "Senior Pricing Enablement Manager",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8211025003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8210997003",
    "category": "Deal Desk / GTM Ops",
-   "location": "Remote, Texas, United States, AMER",
+   "location": "Remote, Colorado, United States, AMER",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -5242,13 +5242,13 @@
    "new": false
   },
   {
-   "id": "gh-fivetran-8210997003",
+   "id": "gh-fivetran-8211025003",
    "company": "Fivetran",
    "status": "",
    "title": "Senior Pricing Enablement Manager",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8210997003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8211025003",
    "category": "Deal Desk / GTM Ops",
-   "location": "Remote, Colorado, United States, AMER",
+   "location": "Remote, Texas, United States, AMER",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -5859,7 +5859,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-alloy-8939980002",
@@ -5999,7 +5999,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-perplexity-be6ffac6-5d72-4768-9f88-d1231a710ec9",
@@ -6199,7 +6199,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR347097",
@@ -6219,7 +6219,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-kombo-e81d0848-b0f3-40e9-9f64-2fabca65fe5b",
@@ -6359,7 +6359,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-braze-8324871",
@@ -7379,7 +7379,7 @@
    "stale": false,
    "source": "Workday",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-databricks-7795026002",
@@ -7739,7 +7739,7 @@
    "stale": false,
    "source": "Workday",
    "score": 75,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR369051-1",
@@ -7759,7 +7759,7 @@
    "stale": false,
    "source": "Workday",
    "score": 75,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-reddit-8411910",
@@ -7879,7 +7879,7 @@
    "stale": false,
    "source": "Workday",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-clickhouse-d2d57fe8-0fe1-4436-b646-d361493e3b9b",
@@ -8519,7 +8519,7 @@
    "stale": false,
    "source": "Workday",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-temporal-1aa528e5-5076-4d98-8b07-92444c692ade",
@@ -8599,7 +8599,7 @@
    "stale": false,
    "source": "Workday",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-databricks-8920011002",
@@ -10699,7 +10699,7 @@
    "stale": false,
    "source": "Workday",
    "score": 60,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-qualtrics-8212185",
@@ -15359,7 +15359,7 @@
    "stale": true,
    "source": "Workday",
    "score": 30,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-persona-4d690536-e287-4f35-95c6-92d558f667bd",
