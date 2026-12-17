@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:49+00:00",
+ "updated": "2026-12-17T01:52+00:00",
  "postings": [
   {
    "id": "ab-writer-c7d46df9-2186-4f5b-9bd1-f538a7517542",
@@ -139,7 +139,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8493506",
@@ -159,7 +159,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8491494",
@@ -179,7 +179,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8492200",
@@ -199,7 +199,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "js-b0thX0N0d05KdW9SQ0k2Z0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFZwTVMxNGVIaHVkV293VG5aalkzaHNlazFoUVVabVFXWmZkbFZQYnpkU1pEUnlNbGRSVmtkNGRERlZYM0pTYTA1WU9HbzVZalpGV2tKaVFTMWhUR3d4U3pNeFREaDJaSFZIVDJ4SlJGbzFVa05LWTFST1JUbG1XR0ZHZHpOUE56bElhM05yVUZka2FrZENiM3BRWmpaUVR5MXhObTlLTjBkbldIcGtkM2N0WnpJM09HNFNGMmhVYTJwaFgyMW5RMDltYlRKeWIxQm5TakpEYVVFd0dpSkJTRTR3UlRkRlRWbDZRekpwV2pkdGFsQXdjVEJEZUMwNFJteFNPRVZyZDNCMzowZWI4MjAzOA",
@@ -359,7 +359,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "js-ZGxiVWdlTlFRcERnRGVnaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2RZTm1sbU9YSkRhalJwZG1GdFZWbGllV2wzYm5aNWRtMU1URjlzWVZGaWFHdzNZbWN3VFdwVFQxWklZbE0wWVZwMmIwUnJNMDlTVXpkblprRkZiek4xVEZOM2RVTlplRFJyVFRWSVZXNHpPWEJxYUdwMmMwTTBaREV6T1hsSU9FaDJjakJHU25CUVVrbDFhSGR2Y1ZSU1kxSlhjVU56VGpCVmFuUnBSVzVETmpsM2NGRVNGMmxFYTJwaE4yMXNTazQzVURKeWIxQTBkRVJtYzBGRkdpSkJTRTR3UlRkR1VqTlhjVEJmVGpCNlVGY3hRVWhJZW1wTVMwNU5lRzVTZUZSMzo2OTM0MmQ3Nw",
@@ -599,7 +599,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8484885",
@@ -619,7 +619,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "js-UXczNndCU2tSbWdaNEFNR0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVZzVkcweU0wbDBRVzV4VWpab1ZtUmpiVkZuYlVGa1FrUnNka2MxVEZGUk9YQnhlbGxaWkdKdVpUSkRjakpSWTFKbWVFaHdWVTlOVld4RWJrVlZjM0ZzZGkwdFoyMTJja2h6WVdKM2VYaFZaVE5VTWxCWWRuWjRhM05DZVdRNVJrbERNRUV0YVUxWGVXRTRla2xGV0RKalFrcFJUbWRUY21Kd1RsTlZVMVZIUTJkTlpWVVNGMmxFYTJwaE4yMXNTazQzVURKeWIxQTBkRVJtYzBGRkdpSkJTRTR3UlRkR1IydHFWMHhqUTJoelNVeEpTRWxJZEc5TmVITjFja2RXTlhkUjo2MzNmMDZiYQ",
@@ -874,6 +874,26 @@
    "office": "Not stated",
    "office_quote": "",
    "pay": "$215K\u2013$317K",
+   "posted": "2026-12-11",
+   "age_days": 5,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 100,
+   "new": false
+  },
+  {
+   "id": "gh-thetradedesk-5321963007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Senior Business Development Director",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5321963007",
+   "category": "Partnerships / BD",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "",
    "posted": "2026-12-11",
    "age_days": 5,
    "stale": false,
@@ -1479,7 +1499,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8494189",
@@ -1499,7 +1519,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-salsify-8988269002",
@@ -1519,7 +1539,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-salsify-8989093002",
@@ -1539,7 +1559,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "js-WFVUbGlfajdaY2VMWEF2dkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTk0VjBaSGMxRnVYMXAyUVRGcGIyTjVUaTFuYldsMGRqWlJlVWxsZVRRNWFVUlBORkZZWm5SbU9IbEZiVE10VWxFMWQxaFdWQzFaV2psU00xZE5ObXBGZWpkeE5HNWFWVGxtTkdaNGNHTmhRVTV2UzBSV1duaGhRVXBDTUhjdGVXRTFXVlZmUzJwb2RVWTFWakJXWjJkd1UyNDNYMnR3UWt4UFYzWndWM1ZrU0RWdldrY1NGMmhVYTJwaFgyMW5RMDltYlRKeWIxQm5TakpEYVVFd0dpSkJTRTR3UlRkSVdFRklWbVJ1VUROdVpuRTJTa3BMWkRnNU5rbDNXbkZNZDJsMzo2ZGNlYjEyYw",
@@ -2319,7 +2339,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "js-Y1FUSXVUOWt3S2JnRXplc0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalJJU0haWldWZFVXa2R0ZG5vd01YZDVaMDlFZG5samNsQTBaVzR5UjJGWFEySkVaa3RTTVc5RGExWnRSekZ2Y0dob1NVZHNSRk16V0RVMlNIQkpiSEp4U1U1NVIxZDVZV2RNV1VRNVpqbFlSSEp3YW5sMVRtRTRYemhMV0VsbVZXWm9SeTB0UlZCVlJWRjRkMWh3TFc5bUxUVllMWEJGVEZCNU0zcFRVQzFZTmprMVkzWVNGMmhVYTJwaFgyMW5RMDltYlRKeWIxQm5TakpEYVVFd0dpSkJTRTR3UlRkR1pXcG5iM2t5WXpORFNrTk9kV0ZwYW5GNlltdzJUazVpVnpWbjo2ZWRiYjRmMg",
@@ -2982,6 +3002,26 @@
    "new": false
   },
   {
+   "id": "gh-thetradedesk-5318933007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Senior People Advisory Partner",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5318933007",
+   "category": "Partnerships / BD",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$113K\u2013$208K",
+   "posted": "2026-12-07",
+   "age_days": 9,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": true
+  },
+  {
    "id": "ab-harvey-ec3d3b54-226c-450f-ac0a-842126d91309",
    "company": "Harvey",
    "status": "Interviewing",
@@ -3119,7 +3159,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8447195",
@@ -3139,7 +3179,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-rogo-60e9dec1-3ae6-46f4-abb9-4c4bedf1d5a0",
@@ -3259,7 +3299,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8402907",
@@ -3274,6 +3314,26 @@
    "office": "Not stated",
    "office_quote": "",
    "pay": "$197K\u2013$290K",
+   "posted": "2026-12-03",
+   "age_days": 13,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-thetradedesk-5316595007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "GM, Strategic Enterprise Partnerships",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5316595007",
+   "category": "Partnerships / BD",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$133K\u2013$245K",
    "posted": "2026-12-03",
    "age_days": 13,
    "stale": false,
@@ -3479,6 +3539,26 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-thetradedesk-5301847007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Go-To-Market Enablement Director",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5301847007",
+   "category": "Deal Desk / GTM Ops",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$124K\u2013$228K",
+   "posted": "2026-12-01",
+   "age_days": 15,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
    "new": true
   },
   {
@@ -3580,6 +3660,26 @@
    "source": "Greenhouse",
    "score": 90,
    "new": false
+  },
+  {
+   "id": "ab-creatoriq-3890aee0-fdc4-4ff7-9272-a9d201c56e18",
+   "company": "CreatorIQ",
+   "status": "",
+   "title": "Customer Success Partner",
+   "url": "https://jobs.ashbyhq.com/creatoriq/3890aee0-fdc4-4ff7-9272-a9d201c56e18",
+   "category": "Partnerships / BD",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$90K \u2013 $100K \u2022 Offers Equity \u2022 Offers Bonus",
+   "posted": "2026-11-30",
+   "age_days": 16,
+   "stale": false,
+   "source": "Ashby",
+   "score": 90,
+   "new": true
   },
   {
    "id": "ab-claylabs-72660287-4da2-4b23-8dcf-f5ce8a998e3b",
@@ -4159,7 +4259,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR359224-1",
@@ -4339,7 +4439,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-baseten-c29d0cad-d4e4-4f96-b5f3-57b33150fcab",
@@ -4519,7 +4619,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 85,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8494203",
@@ -4539,7 +4639,27 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 85,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "gh-doordashusa-8494738",
+   "company": "DoorDash",
+   "status": "",
+   "title": "Account Manager, CPG",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494738",
+   "category": "Account Manager / Expansion",
+   "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$137K\u2013$202K",
+   "posted": "2026-12-16",
+   "age_days": 0,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 85,
+   "new": false
   },
   {
    "id": "gh-doordashusa-8487306",
@@ -4559,7 +4679,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 85,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8487768",
@@ -4579,7 +4699,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 85,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8487780",
@@ -4599,7 +4719,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 85,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8488119",
@@ -4619,7 +4739,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 85,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8487804",
@@ -4639,7 +4759,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 85,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-figma-6288746004",
@@ -4740,6 +4860,26 @@
    "source": "Ashby",
    "score": 80,
    "new": false
+  },
+  {
+   "id": "gh-customerio-8487610",
+   "company": "Customer.io",
+   "status": "",
+   "title": "Senior Account Executive - AMER (Remote)",
+   "url": "https://job-boards.greenhouse.io/customerio/jobs/8487610",
+   "category": "Account Executive",
+   "location": "Americas Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "$230K\u2013$260K",
+   "posted": "2026-12-16",
+   "age_days": 0,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": true
   },
   {
    "id": "js-ZTBUSGlKT25LdXpUX3VTakFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbE4xZW1KaVltWTRaV2MxYldwdGJHVnZUSGw1Ym04d1RHODNkRnBEUXpCT2VXeE5lVWRoUkRGSFNUTk9aMlp3Y1cxT2JrNWtTSGx0YW1JelVtMXdSbUZQUmpkalZEQlFORUpXY1MxWVFYZzRiRTAzVnpsa2Vtb3liM3AyVHpVemRFTlhORmg1Y2xjeldsRnhTRU51WTJWeWExVnhaM3BXZEVKQ09IWlRaRzFKU0ZsVVNXc1NGbXRFYTJwaE9GbFlOalo1ZURSM1gyVnBOM1puUW1jYUlrRklUakJGTjBWYVlVUnROVkJyZERGWGVqVkhSVTFrTVhodVZFVnRNRzFoVGxFOjNmNDZlNTJj",
@@ -5139,7 +5279,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "js-dWxtcTVONmdVbldwdUZGLUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZbUZTWmpKdVZIZHdaekEwU0RSSVgzbGtPRm81T0dWWGFGaG1jRTlYVWt0c2VVTkxRM2RoZFZCNWRFWklaWGhYWnpoa01rRkZXalZUYTJ4RU5UUnhXRFE1Wm1SRFVUUmpRakpRUm0xRFgzZ3dMV1poU0ZCdlQwUmtjbWRzV2pkeFMxZG1PVEUxVkdkUWRHeFJZMEpzVVU5WmNIRm1PRUZPVlRSZk1EUnhkVTVNU21WUk5Xb1NGbXRFYTJwaE9GbFlOalo1ZURSM1gyVnBOM1puUW1jYUlrRklUakJGTjBoNU9FNVFaRmxMU0c1WmExaGhRMmt6WkcxcFMweEJSR3BLUzBFOmI4MzJhOGVi",
@@ -5819,7 +5959,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-narvar-8447927",
@@ -5839,7 +5979,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
@@ -7402,6 +7542,26 @@
    "new": false
   },
   {
+   "id": "ab-webflow-41f0821d-441f-4898-ae9c-77f9155c0c33",
+   "company": "Webflow",
+   "status": "",
+   "title": "Enterprise Account Executive - East",
+   "url": "https://jobs.ashbyhq.com/webflow/41f0821d-441f-4898-ae9c-77f9155c0c33",
+   "category": "Enterprise AE",
+   "location": "United States",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "- Location: Remote-first (United States; & ON, Canada; must be on CST or EST)",
+   "pay": "$340K\u2013$426K",
+   "posted": "2026-11-16",
+   "age_days": 30,
+   "stale": false,
+   "source": "Ashby",
+   "score": 80,
+   "new": true
+  },
+  {
    "id": "wd-salesforce-JR365618",
    "company": "Salesforce",
    "status": "",
@@ -7460,6 +7620,26 @@
    "source": "Greenhouse",
    "score": 80,
    "new": false
+  },
+  {
+   "id": "gh-contentful-8386353",
+   "company": "Contentful",
+   "status": "",
+   "title": "Mid Market Account Executive",
+   "url": "https://job-boards.greenhouse.io/contentful/jobs/8386353",
+   "category": "Mid-Market AE",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$109K\u2013$146K",
+   "posted": "2026-11-13",
+   "age_days": 33,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": true
   },
   {
    "id": "ab-rogo-2df653fe-8ad2-4099-9c09-853bec311377",
@@ -7559,7 +7739,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR367278",
@@ -7699,6 +7879,26 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
+   "new": false
+  },
+  {
+   "id": "sr-optimizely-744000160860750",
+   "company": "Optimizely",
+   "status": "",
+   "title": "Senior Enterprise Account Executive",
+   "url": "https://jobs.smartrecruiters.com/Optimizely/744000160860750--senior-enterprise-account-executive-",
+   "category": "Enterprise AE",
+   "location": "New York, NY, United States",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-11-10",
+   "age_days": 36,
+   "stale": false,
+   "source": "SmartRecruiters",
+   "score": 80,
    "new": true
   },
   {
@@ -7799,7 +7999,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8367968",
@@ -7818,6 +8018,26 @@
    "age_days": 37,
    "stale": false,
    "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "ab-creatoriq-91450622-234d-4add-858f-8dc5fa72d404",
+   "company": "CreatorIQ",
+   "status": "",
+   "title": "Enterprise Account Executive - Agency",
+   "url": "https://jobs.ashbyhq.com/creatoriq/91450622-234d-4add-858f-8dc5fa72d404",
+   "category": "Enterprise AE",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$121K \u2013 $145K \u2022 Offers Equity \u2022 Offers Commission",
+   "posted": "2026-11-09",
+   "age_days": 37,
+   "stale": false,
+   "source": "Ashby",
    "score": 80,
    "new": true
   },
@@ -7979,7 +8199,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR350903",
@@ -8059,7 +8279,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-kombo-3db12412-595f-4dc9-8445-456f468f281d",
@@ -8179,7 +8399,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-numeric-11b7a65c-b9e5-44ee-9c1c-41d446abefb5",
@@ -8699,6 +8919,26 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
+   "new": false
+  },
+  {
+   "id": "ab-creatoriq-9083af38-6bea-4b97-b63f-6bdbf4ed465c",
+   "company": "CreatorIQ",
+   "status": "",
+   "title": "Enterprise Account Executive",
+   "url": "https://jobs.ashbyhq.com/creatoriq/9083af38-6bea-4b97-b63f-6bdbf4ed465c",
+   "category": "Enterprise AE",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "$120K \u2013 $130K \u2022 Offers Equity \u2022 Offers Commission",
+   "posted": "2026-10-22",
+   "age_days": 55,
+   "stale": false,
+   "source": "Ashby",
+   "score": 80,
    "new": true
   },
   {
@@ -8739,7 +8979,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-chainguard-4718158006",
@@ -8779,7 +9019,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-rogo-a8715a30-874b-447f-9829-78d772ec060a",
@@ -8939,7 +9179,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-baseten-e3677df5-97b8-4a90-8ed8-135742c675f6",
@@ -9102,6 +9342,26 @@
    "new": false
   },
   {
+   "id": "gh-contentful-8278596",
+   "company": "Contentful",
+   "status": "",
+   "title": "Enterprise Account Executive",
+   "url": "https://job-boards.greenhouse.io/contentful/jobs/8278596",
+   "category": "Enterprise AE",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$109K\u2013$181K",
+   "posted": "2026-10-13",
+   "age_days": 64,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": true
+  },
+  {
    "id": "ab-plaid-6a872dae-0b58-40b0-bdf8-22e18c5d346f",
    "company": "Plaid",
    "status": "",
@@ -9159,7 +9419,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "wd-salesforce-JR287441",
@@ -9219,7 +9479,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8265444",
@@ -9239,7 +9499,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-plaid-3c20e5d7-70e7-4f16-9c10-478c095d974a",
@@ -9319,7 +9579,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8262815",
@@ -9339,7 +9599,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8259455",
@@ -9359,7 +9619,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8259297",
@@ -9379,7 +9639,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-klaviyo-8013032003",
@@ -9422,6 +9682,46 @@
    "new": false
   },
   {
+   "id": "gh-thetradedesk-5255434007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Business Development Director",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5255434007",
+   "category": "Partnerships / BD",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$76K\u2013$141K",
+   "posted": "2026-10-02",
+   "age_days": 75,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": true
+  },
+  {
+   "id": "gh-thetradedesk-5255380007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Senior Director, Business Development (Pharma)",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5255380007",
+   "category": "Partnerships / BD",
+   "location": "Chicago; New York",
+   "tag": "NYC",
+   "office_days": 2,
+   "office": "2 days",
+   "office_quote": "\u2022 This role follows a hybrid work model, with in-office expectations Tuesday through Thursday in our NYC office.",
+   "pay": "$133K\u2013$245K",
+   "posted": "2026-10-02",
+   "age_days": 75,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": true
+  },
+  {
    "id": "lv-pigment-92918808-126e-425d-b4a7-023a9525afd2",
    "company": "Pigment",
    "status": "Applied",
@@ -9440,6 +9740,26 @@
    "source": "Lever",
    "score": 80,
    "new": false
+  },
+  {
+   "id": "ab-creatoriq-1ff6c23b-c4d7-4f70-a5a9-6a9d9a1bf2d8",
+   "company": "CreatorIQ",
+   "status": "",
+   "title": "Customer Success Partner",
+   "url": "https://jobs.ashbyhq.com/creatoriq/1ff6c23b-c4d7-4f70-a5a9-6a9d9a1bf2d8",
+   "category": "Partnerships / BD",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$90K \u2013 $100K \u2022 Offers Equity \u2022 Offers Bonus",
+   "posted": "2026-10-01",
+   "age_days": 76,
+   "stale": false,
+   "source": "Ashby",
+   "score": 80,
+   "new": true
   },
   {
    "id": "ab-eliseai-b6cc0e6c-9476-4b4e-8d4f-68e0255e05d4",
@@ -9499,7 +9819,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-alphasense-8853248002",
@@ -9579,7 +9899,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8209572",
@@ -9599,7 +9919,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8227346",
@@ -9614,6 +9934,26 @@
    "office": "Not stated",
    "office_quote": "",
    "pay": "$125K\u2013$185K",
+   "posted": "2026-09-23",
+   "age_days": 84,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "gh-thetradedesk-5246767007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "General Manager, Revenue Operations",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5246767007",
+   "category": "Deal Desk / GTM Ops",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$201K\u2013$368K",
    "posted": "2026-09-23",
    "age_days": 84,
    "stale": false,
@@ -9799,7 +10139,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 75,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-dropbox-8433783",
@@ -9860,6 +10200,26 @@
    "source": "Ashby",
    "score": 70,
    "new": false
+  },
+  {
+   "id": "ab-webflow-f6a43965-153d-47db-a1e3-9d8c58728a0e",
+   "company": "Webflow",
+   "status": "",
+   "title": "Growth Account Executive - West",
+   "url": "https://jobs.ashbyhq.com/webflow/f6a43965-153d-47db-a1e3-9d8c58728a0e",
+   "category": "Account Executive",
+   "location": "United States / Canada (BC & ON only)",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "- Location: Remote-first (United States; BC, Canada)",
+   "pay": "$143K\u2013$179K",
+   "posted": "2026-12-02",
+   "age_days": 14,
+   "stale": false,
+   "source": "Ashby",
+   "score": 70,
+   "new": true
   },
   {
    "id": "gh-gitlab-8950024002",
@@ -9939,7 +10299,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-temporal-48072bf7-9536-4fc6-903a-706cc15be276",
@@ -10000,6 +10360,26 @@
    "source": "Ashby",
    "score": 70,
    "new": false
+  },
+  {
+   "id": "ab-webflow-4ab42a58-1e0a-4837-a343-b03357fc5f16",
+   "company": "Webflow",
+   "status": "",
+   "title": "Corporate Account Executive - West",
+   "url": "https://jobs.ashbyhq.com/webflow/4ab42a58-1e0a-4837-a343-b03357fc5f16",
+   "category": "Account Executive",
+   "location": "United States / Canada (BC & ON only)",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "- Location: Remote-first (United States, West Region; or BC, Canada).",
+   "pay": "$237K\u2013$295K",
+   "posted": "2026-11-17",
+   "age_days": 29,
+   "stale": false,
+   "source": "Ashby",
+   "score": 70,
+   "new": true
   },
   {
    "id": "ab-vanta-ffc75064-fbdc-4cd1-bf0e-a4ace20dce81",
@@ -10222,6 +10602,26 @@
    "new": false
   },
   {
+   "id": "ab-sanity-15a2442a-76c5-44cf-b4c8-ba8ec102859a",
+   "company": "Sanity",
+   "status": "",
+   "title": "Director, Revenue Operations",
+   "url": "https://jobs.ashbyhq.com/sanity/15a2442a-76c5-44cf-b4c8-ba8ec102859a",
+   "category": "Deal Desk / GTM Ops",
+   "location": "Remote in the United States",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-11-12",
+   "age_days": 34,
+   "stale": false,
+   "source": "Ashby",
+   "score": 70,
+   "new": true
+  },
+  {
    "id": "gh-alphasense-8934007002",
    "company": "AlphaSense",
    "status": "",
@@ -10440,6 +10840,26 @@
    "source": "Greenhouse",
    "score": 70,
    "new": false
+  },
+  {
+   "id": "gh-thetradedesk-5289254007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Senior Account Executive - Pharma",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5289254007",
+   "category": "Account Executive",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": 2,
+   "office": "2 days",
+   "office_quote": "\u2022 This role follows a hybrid model, with in office expectations Tuesday through Thursday in our NYC office.",
+   "pay": "$76K\u2013$141K",
+   "posted": "2026-11-09",
+   "age_days": 37,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 70,
+   "new": true
   },
   {
    "id": "ab-supabase-090aa2a7-e0ee-49a6-837e-6817147d2d31",
@@ -11222,6 +11642,26 @@
    "new": false
   },
   {
+   "id": "ab-creatoriq-cc45b195-6014-4581-aba6-d101bdd59dfd",
+   "company": "CreatorIQ",
+   "status": "",
+   "title": "Enterprise Account Executive",
+   "url": "https://jobs.ashbyhq.com/creatoriq/cc45b195-6014-4581-aba6-d101bdd59dfd",
+   "category": "Enterprise AE",
+   "location": "Atlanta / North Carolina",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "$120K \u2013 $130K \u2022 Offers Equity \u2022 Offers Commission",
+   "posted": "2026-10-23",
+   "age_days": 54,
+   "stale": false,
+   "source": "Ashby",
+   "score": 70,
+   "new": true
+  },
+  {
    "id": "ab-nooks-c1de77fc-cedf-4b7f-910f-14d6d0ec0fd3",
    "company": "Nooks",
    "status": "Interviewing",
@@ -11782,6 +12222,26 @@
    "new": false
   },
   {
+   "id": "gh-thetradedesk-5261312007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Senior Account Executive - CPG",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5261312007",
+   "category": "Account Executive",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$76K\u2013$141K",
+   "posted": "2026-10-09",
+   "age_days": 68,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 70,
+   "new": true
+  },
+  {
    "id": "ab-harvey-3240924a-de11-45c5-aabe-980474f8b0a8",
    "company": "Harvey",
    "status": "Interviewing",
@@ -11819,7 +12279,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-cohere-d4c55e53-850e-4bf9-bd34-de86ab27ebc2",
@@ -11860,6 +12320,26 @@
    "source": "Greenhouse",
    "score": 70,
    "new": false
+  },
+  {
+   "id": "gh-thetradedesk-5254524007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Associate Account Director",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5254524007",
+   "category": "Account Executive",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$92K\u2013$169K",
+   "posted": "2026-10-06",
+   "age_days": 71,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 70,
+   "new": true
   },
   {
    "id": "gh-toast-8250182",
@@ -12080,6 +12560,26 @@
    "source": "Greenhouse",
    "score": 70,
    "new": false
+  },
+  {
+   "id": "gh-customerio-8227145",
+   "company": "Customer.io",
+   "status": "",
+   "title": "Mid-Market Account Executive, Americas",
+   "url": "https://job-boards.greenhouse.io/customerio/jobs/8227145",
+   "category": "Mid-Market AE",
+   "location": "Americas Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-09-24",
+   "age_days": 83,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 70,
+   "new": true
   },
   {
    "id": "gh-gomotive-8502748002",
@@ -12342,6 +12842,26 @@
    "new": false
   },
   {
+   "id": "gh-customerio-8406384",
+   "company": "Customer.io",
+   "status": "",
+   "title": "Sr Account Manager, AMER (Remote)",
+   "url": "https://job-boards.greenhouse.io/customerio/jobs/8406384",
+   "category": "Account Manager / Expansion",
+   "location": "Americas Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "$142K\u2013$171K",
+   "posted": "2026-11-20",
+   "age_days": 26,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 65,
+   "new": true
+  },
+  {
    "id": "gh-twilio-8384556",
    "company": "Twilio",
    "status": "",
@@ -12479,7 +12999,7 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 65,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-pinterest-8233213",
@@ -12560,6 +13080,26 @@
    "source": "Ashby",
    "score": 60,
    "new": false
+  },
+  {
+   "id": "ab-webflow-fd931bdf-3b7f-4623-9b80-fa6200aae619",
+   "company": "Webflow",
+   "status": "",
+   "title": "Growth Account Executive - East",
+   "url": "https://jobs.ashbyhq.com/webflow/fd931bdf-3b7f-4623-9b80-fa6200aae619",
+   "category": "Account Executive",
+   "location": "United States / Canada (BC & ON only)",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "- Location: Remote-first (United States; BC, Canada)",
+   "pay": "$143K\u2013$179K",
+   "posted": "2026-11-10",
+   "age_days": 36,
+   "stale": false,
+   "source": "Ashby",
+   "score": 60,
+   "new": true
   },
   {
    "id": "ab-supabase-9a48e441-16c8-488d-a056-0e132f09d65d",
@@ -12862,6 +13402,26 @@
    "new": false
   },
   {
+   "id": "gh-customerio-8353711",
+   "company": "Customer.io",
+   "status": "",
+   "title": "Account Manager, AMER (Remote)",
+   "url": "https://job-boards.greenhouse.io/customerio/jobs/8353711",
+   "category": "Account Manager / Expansion",
+   "location": "Americas Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "$112K\u2013$128K",
+   "posted": "2026-11-09",
+   "age_days": 37,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 55,
+   "new": true
+  },
+  {
    "id": "gh-twilio-8350197",
    "company": "Twilio",
    "status": "",
@@ -13079,7 +13639,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-75188477-8fd8-4e18-85e0-b212496a4edd",
@@ -13179,7 +13739,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-harvey-f361b7ea-82c6-4061-ad24-1419b4ca3c7b",
@@ -13279,7 +13839,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-mirakl-6164521004",
@@ -13299,7 +13859,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-notion-be994bb4-c680-4f57-b3bd-7e689175317f",
@@ -13379,7 +13939,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-bb1bec73-e828-491c-abcb-38913f613158",
@@ -13419,7 +13979,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-8160170",
@@ -13439,7 +13999,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-tripactions-8109831",
@@ -13480,6 +14040,46 @@
    "source": "Ashby",
    "score": 50,
    "new": false
+  },
+  {
+   "id": "gh-amperity-8156553",
+   "company": "Amperity",
+   "status": "",
+   "title": "Director of Partnerships",
+   "url": "https://amperity.com/careers?gh_jid=8156553#openpositions",
+   "category": "Partnerships / BD",
+   "location": "New York, NY",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$178K\u2013$245K",
+   "posted": "2026-08-25",
+   "age_days": 113,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 50,
+   "new": true
+  },
+  {
+   "id": "gh-later-8738715002",
+   "company": "Later",
+   "status": "",
+   "title": "Manager, Talent Partnerships",
+   "url": "https://job-boards.greenhouse.io/later/jobs/8738715002",
+   "category": "Partnerships / BD",
+   "location": "Boston, Massachusetts, United States; California, United States (Remote); Illinois, United States (Remote); New York, United States (Remote); Vancouver, British Columbia, Canada; Washington, United States (Remote)",
+   "tag": "NYC",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "For select positions, we are open to hiring fully remote candidates.",
+   "pay": "$85K\u2013$100K",
+   "posted": "2026-08-24",
+   "age_days": 114,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 50,
+   "new": true
   },
   {
    "id": "ab-eliseai-f5ffe1fb-ac50-41ee-ae45-db8b278aba5a",
@@ -13559,7 +14159,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-eliseai-9e670a66-5000-459f-8702-52b9133b9800",
@@ -13779,7 +14379,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-cockroachlabs-8079608",
@@ -13902,6 +14502,26 @@
    "new": false
   },
   {
+   "id": "gh-movableink-8064119",
+   "company": "Movable Ink",
+   "status": "",
+   "title": "Senior Business Development Representative",
+   "url": "https://movableink.com/job-listing?gh_jid=8064119",
+   "category": "Partnerships / BD",
+   "location": "Movable Ink - NYC ",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-07-17",
+   "age_days": 152,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 50,
+   "new": true
+  },
+  {
    "id": "ab-harvey-9fe1324c-8eeb-4138-ab85-f4d75968e48a",
    "company": "Harvey",
    "status": "Interviewing",
@@ -13942,6 +14562,26 @@
    "new": false
   },
   {
+   "id": "gh-thetradedesk-5187918007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Senior Business Development Director (HoldCo)",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5187918007",
+   "category": "Partnerships / BD",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": 2,
+   "office": "2 days",
+   "office_quote": "\u2022 This role follows a hybrid work model, with in-office expectations Tuesday through Thursday in our NYC office.",
+   "pay": "$121K\u2013$223K",
+   "posted": "2026-07-15",
+   "age_days": 154,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 50,
+   "new": true
+  },
+  {
    "id": "ab-spade-6297ade8-b25d-4b9f-8c53-6654849f14e8",
    "company": "Spade",
    "status": "Applied",
@@ -13979,7 +14619,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-mercury-6114207004",
@@ -14159,7 +14799,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-sigmacomputing-7767894003",
@@ -14399,7 +15039,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-doordashusa-7895937",
@@ -14419,7 +15059,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-scaleai-4689917005",
@@ -14478,6 +15118,26 @@
    "age_days": 232,
    "stale": true,
    "source": "Greenhouse",
+   "score": 50,
+   "new": false
+  },
+  {
+   "id": "ab-mutiny-13d38c51-7bdf-44c5-ab92-4ee876933913",
+   "company": "Mutiny",
+   "status": "",
+   "title": "Enterprise Account Executive",
+   "url": "https://jobs.ashbyhq.com/Mutiny/13d38c51-7bdf-44c5-ab92-4ee876933913",
+   "category": "Enterprise AE",
+   "location": "In person in New York City",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "On-site (days not stated)",
+   "office_quote": "",
+   "pay": "$250K \u2013 $300K \u2022 Offers Equity \u2022 50/50 base and variable",
+   "posted": "2026-04-28",
+   "age_days": 232,
+   "stale": true,
+   "source": "Ashby",
    "score": 50,
    "new": true
   },
@@ -15339,7 +15999,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-claylabs-b4d7e281-39ff-4d7b-bf16-940eb8b85a90",
@@ -15540,6 +16200,26 @@
    "source": "Greenhouse",
    "score": 40,
    "new": false
+  },
+  {
+   "id": "ab-sanity-57aa0802-8509-47b7-aa0e-b2dc69c5dea7",
+   "company": "Sanity",
+   "status": "",
+   "title": "Director, Sales Enablement",
+   "url": "https://jobs.ashbyhq.com/sanity/57aa0802-8509-47b7-aa0e-b2dc69c5dea7",
+   "category": "Deal Desk / GTM Ops",
+   "location": "San Francisco Bay Area",
+   "tag": "Remote",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-09-09",
+   "age_days": 98,
+   "stale": true,
+   "source": "Ashby",
+   "score": 40,
+   "new": true
   },
   {
    "id": "gh-braze-8180534",
@@ -16202,6 +16882,26 @@
    "new": false
   },
   {
+   "id": "gh-thetradedesk-5176019007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "General Manager, Value Added Resellers",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5176019007",
+   "category": "Account Executive",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$147K\u2013$269K",
+   "posted": "2026-07-20",
+   "age_days": 149,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 40,
+   "new": true
+  },
+  {
    "id": "gh-databricks-8626215002",
    "company": "Databricks",
    "status": "",
@@ -16659,7 +17359,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-braze-7954008",
@@ -16822,6 +17522,46 @@
    "new": false
   },
   {
+   "id": "ab-sanity-29d2b4fb-a14d-4769-b984-54b275d2efda",
+   "company": "Sanity",
+   "status": "",
+   "title": "Enterprise Account Executive (US)",
+   "url": "https://jobs.ashbyhq.com/sanity/29d2b4fb-a14d-4769-b984-54b275d2efda",
+   "category": "Enterprise AE",
+   "location": "Remote in the United States",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-04-06",
+   "age_days": 254,
+   "stale": true,
+   "source": "Ashby",
+   "score": 40,
+   "new": true
+  },
+  {
+   "id": "ab-sanity-2a3c282b-21f0-475b-8115-525275a209a4",
+   "company": "Sanity",
+   "status": "",
+   "title": "Enterprise Account Executive - Existing Customers (US/Canada)",
+   "url": "https://jobs.ashbyhq.com/sanity/2a3c282b-21f0-475b-8115-525275a209a4",
+   "category": "Enterprise AE",
+   "location": "Remote in the United States",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-04-06",
+   "age_days": 254,
+   "stale": true,
+   "source": "Ashby",
+   "score": 40,
+   "new": true
+  },
+  {
    "id": "ab-notion-b21fef72-4864-4a3e-a627-91557a0f8a36",
    "company": "Notion",
    "status": "",
@@ -16959,7 +17699,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-airtable-8403127002",
@@ -17079,7 +17819,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-4ace4f88-26af-45a1-bb70-d022a6cfc4fe",
@@ -17342,6 +18082,26 @@
    "new": false
   },
   {
+   "id": "gh-grin-4555260005",
+   "company": "Grin",
+   "status": "",
+   "title": "Associate Business Development Representative",
+   "url": "https://grin.co/careers/jobs/?gh_jid=4555260005",
+   "category": "Partnerships / BD",
+   "location": "The USA (Remote)",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "GRIN was founded in Sacramento, CA and is committed to 100% remote work.",
+   "pay": "",
+   "posted": "2025-04-17",
+   "age_days": 608,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 40,
+   "new": true
+  },
+  {
    "id": "ab-baseten-0d1f68d4-ee6c-4b5f-9ef9-21a2dabbc152",
    "company": "Baseten",
    "status": "Applied",
@@ -17362,6 +18122,26 @@
    "new": false
   },
   {
+   "id": "gh-grin-4544630005",
+   "company": "Grin",
+   "status": "",
+   "title": "Business Development Representative",
+   "url": "https://grin.co/careers/jobs/?gh_jid=4544630005",
+   "category": "Partnerships / BD",
+   "location": "The USA (Remote)",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "GRIN was founded in Sacramento, CA and is committed to 100% remote work.",
+   "pay": "",
+   "posted": "2025-03-25",
+   "age_days": 631,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 40,
+   "new": true
+  },
+  {
    "id": "gh-carta-6359143003",
    "company": "Carta",
    "status": "",
@@ -17380,6 +18160,26 @@
    "source": "Greenhouse",
    "score": 40,
    "new": false
+  },
+  {
+   "id": "gh-thetradedesk-4614125007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Lead Associate Account Director",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/4614125007",
+   "category": "Account Executive",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$91K\u2013$168K",
+   "posted": "2025-01-02",
+   "age_days": 713,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 40,
+   "new": true
   },
   {
    "id": "lv-pigment-869f8f33-87dd-4d34-b515-010d6078089a",
@@ -17559,7 +18359,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 35,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-tripactions-7834422",
@@ -17602,6 +18402,26 @@
    "new": false
   },
   {
+   "id": "gh-thetradedesk-5026700007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Senior Programmatic Account Manager",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5026700007",
+   "category": "Account Manager / Expansion",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$72K\u2013$132K",
+   "posted": "2026-02-27",
+   "age_days": 292,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 35,
+   "new": true
+  },
+  {
    "id": "gh-doordashusa-7612643",
    "company": "DoorDash",
    "status": "",
@@ -17616,6 +18436,26 @@
    "pay": "$137K\u2013$202K",
    "posted": "2026-02-13",
    "age_days": 306,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 35,
+   "new": false
+  },
+  {
+   "id": "gh-thetradedesk-4483280007",
+   "company": "The Trade Desk",
+   "status": "",
+   "title": "Programmatic Account Manager",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/4483280007",
+   "category": "Account Manager / Expansion",
+   "location": "New York",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$55K\u2013$102K",
+   "posted": "2024-08-16",
+   "age_days": 852,
    "stale": true,
    "source": "Greenhouse",
    "score": 35,
@@ -17882,6 +18722,26 @@
    "new": false
   },
   {
+   "id": "gh-grin-4479806005",
+   "company": "Grin",
+   "status": "",
+   "title": "Account Executive",
+   "url": "https://grin.co/careers/jobs/?gh_jid=4479806005",
+   "category": "Account Executive",
+   "location": "The USA (Remote)",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "GRIN was founded in Sacramento, CA and is committed to 100% remote work.",
+   "pay": "",
+   "posted": "2024-10-02",
+   "age_days": 805,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 30,
+   "new": true
+  },
+  {
    "id": "gh-pagerduty-6186857004",
    "company": "PagerDuty",
    "status": "",
@@ -17919,7 +18779,7 @@
    "stale": true,
    "source": "Greenhouse",
    "score": 25,
-   "new": true
+   "new": false
   },
   {
    "id": "ab-sardine-472473f8-41f0-4525-b827-b5561bf5ff0a",
@@ -17959,7 +18819,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 25,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-pagerduty-5818237004",
@@ -18038,6 +18898,12 @@
    "open_roles": 159
   },
   {
+   "company": "Amperity",
+   "ats": "Greenhouse",
+   "slug": "amperity",
+   "open_roles": 14
+  },
+  {
    "company": "Amplitude",
    "ats": "Ashby",
    "slug": "amplitude",
@@ -18110,6 +18976,12 @@
    "open_roles": 8
   },
   {
+   "company": "Canva",
+   "ats": "SmartRecruiters",
+   "slug": "canva",
+   "open_roles": 41
+  },
+  {
    "company": "Carta",
    "ats": "Greenhouse",
    "slug": "carta",
@@ -18152,6 +19024,12 @@
    "open_roles": 7
   },
   {
+   "company": "Cognism",
+   "ats": "Greenhouse",
+   "slug": "cognism",
+   "open_roles": 8
+  },
+  {
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
@@ -18176,6 +19054,18 @@
    "open_roles": 39
   },
   {
+   "company": "Contentful",
+   "ats": "Greenhouse",
+   "slug": "contentful",
+   "open_roles": 46
+  },
+  {
+   "company": "CreatorIQ",
+   "ats": "Ashby",
+   "slug": "creatoriq",
+   "open_roles": 34
+  },
+  {
    "company": "Cribl",
    "ats": "Ashby",
    "slug": "cribl",
@@ -18186,6 +19076,12 @@
    "ats": "Ashby",
    "slug": "crusoe",
    "open_roles": 247
+  },
+  {
+   "company": "Customer.io",
+   "ats": "Greenhouse",
+   "slug": "customerio",
+   "open_roles": 14
   },
   {
    "company": "Databricks",
@@ -18204,6 +19100,12 @@
    "ats": "Ashby",
    "slug": "decagon",
    "open_roles": 90
+  },
+  {
+   "company": "Demandbase",
+   "ats": "Ashby",
+   "slug": "demandbase",
+   "open_roles": 11
   },
   {
    "company": "Dialpad",
@@ -18320,6 +19222,12 @@
    "open_roles": 119
   },
   {
+   "company": "Grin",
+   "ats": "Greenhouse",
+   "slug": "grin",
+   "open_roles": 3
+  },
+  {
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
@@ -18336,6 +19244,12 @@
    "ats": "Ashby",
    "slug": "hightouch",
    "open_roles": 1
+  },
+  {
+   "company": "Hootsuite",
+   "ats": "Greenhouse",
+   "slug": "hootsuite",
+   "open_roles": 19
   },
   {
    "company": "Huntress",
@@ -18384,6 +19298,12 @@
    "ats": "Greenhouse",
    "slug": "lastpass",
    "open_roles": 8
+  },
+  {
+   "company": "Later",
+   "ats": "Greenhouse",
+   "slug": "later",
+   "open_roles": 27
   },
   {
    "company": "LaunchDarkly",
@@ -18458,6 +19378,18 @@
    "open_roles": 178
   },
   {
+   "company": "Movable Ink",
+   "ats": "Greenhouse",
+   "slug": "movableink",
+   "open_roles": 17
+  },
+  {
+   "company": "Mutiny",
+   "ats": "Ashby",
+   "slug": "mutiny",
+   "open_roles": 7
+  },
+  {
    "company": "Narvar",
    "ats": "Greenhouse",
    "slug": "narvar",
@@ -18504,6 +19436,12 @@
    "ats": "Greenhouse",
    "slug": "okta",
    "open_roles": 338
+  },
+  {
+   "company": "Optimizely",
+   "ats": "SmartRecruiters",
+   "slug": "optimizely",
+   "open_roles": 38
   },
   {
    "company": "Outreach",
@@ -18668,6 +19606,12 @@
    "open_roles": 17
   },
   {
+   "company": "Sanity",
+   "ats": "Ashby",
+   "slug": "sanity",
+   "open_roles": 35
+  },
+  {
    "company": "Sardine",
    "ats": "Ashby",
    "slug": "sardine",
@@ -18758,6 +19702,12 @@
    "open_roles": 101
   },
   {
+   "company": "The Trade Desk",
+   "ats": "Greenhouse",
+   "slug": "thetradedesk",
+   "open_roles": 151
+  },
+  {
    "company": "Thera",
    "ats": "Ashby",
    "slug": "thera",
@@ -18788,6 +19738,12 @@
    "open_roles": 104
   },
   {
+   "company": "Typeface",
+   "ats": "Greenhouse",
+   "slug": "typeface",
+   "open_roles": 16
+  },
+  {
    "company": "Unit",
    "ats": "Ashby",
    "slug": "unit",
@@ -18812,10 +19768,28 @@
    "open_roles": 2
   },
   {
+   "company": "Webflow",
+   "ats": "Ashby",
+   "slug": "webflow",
+   "open_roles": 20
+  },
+  {
+   "company": "Wistia",
+   "ats": "Ashby",
+   "slug": "wistia",
+   "open_roles": 2
+  },
+  {
    "company": "Writer",
    "ats": "Ashby",
    "slug": "writer",
    "open_roles": 50
+  },
+  {
+   "company": "Yieldmo",
+   "ats": "Greenhouse",
+   "slug": "yieldmo",
+   "open_roles": 5
   },
   {
    "company": "ZoomInfo",
@@ -18831,13 +19805,16 @@
   "Arctic Wolf",
   "beehiiv",
   "Bilt Rewards",
+  "Bluecore",
   "Bolt",
+  "Bombora",
   "Chainalysis",
   "Clari",
   "Clio",
   "CommentSold",
   "Common Room",
   "Cursor (Anysphere)",
+  "Dash Hudson",
   "dbt Labs",
   "EvenUp",
   "Fanatics",
@@ -18847,8 +19824,13 @@
   "Grammarly",
   "Hebbia",
   "Highspot",
+  "HubSpot",
+  "Innovid",
   "Ironclad",
+  "Jasper",
   "Klarna",
+  "LiveRamp",
+  "Mediaocean",
   "Mercari",
   "Mistral AI",
   "Newfront",
@@ -18864,7 +19846,9 @@
   "Rokt",
   "Runway",
   "SafetyCulture",
+  "Seamless.AI",
   "Seismic",
+  "Semrush",
   "Shippo",
   "Shopify",
   "Sprinto",
@@ -18874,6 +19858,7 @@
   "The RealReal",
   "ThredUp",
   "Vendr",
+  "Vidyard",
   "Watershed",
   "Whatnot",
   "Zendesk",
