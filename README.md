@@ -11,7 +11,7 @@ To edit either file, open it on GitHub, click the pencil icon, then **Commit cha
 
 ## How scoring works (0–100)
 
-- **Role fit:** 50 for mid-market, enterprise or founding AE, partnerships, or deal desk/GTM ops roles. 40 for other AE roles and 35 for account manager roles.
+- **Role fit:** 50 for mid-market, enterprise or founding AE, partnerships, GTM strategy & ops, or deal desk/enablement/biz ops roles. 40 for other AE roles and 35 for account manager roles.
 - **Location:** +30 for NYC, +20 for US-remote.
 - **Freshness:** +20 if posted in the last 7 days, +10 if in the last 30 days, −30 if older than 90 days.
 

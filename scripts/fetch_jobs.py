@@ -200,7 +200,8 @@ def from_smartrecruiters(slug):
 
 
 WORKDAY_SEARCHES = ["account executive", "partner", "partnerships", "account manager", "sales",
-                    "deal desk", "revenue operations", "business development", "alliances"]
+                    "deal desk", "revenue operations", "sales operations", "gtm strategy", "sales strategy",
+                    "business development", "alliances"]
 
 
 def workday_parts(slug):
@@ -284,7 +285,7 @@ def from_workday(slug):
 
 JSEARCH = ROOT / "jsearch.json"
 JSEARCH_QUERIES = ["account executive in New York, NY", "partnerships manager in New York, NY",
-                   "deal desk OR revenue operations in New York, NY", "account executive remote",
+                   "deal desk OR revenue operations OR GTM strategy in New York, NY", "account executive remote",
                    "partnerships remote"]
 
 
@@ -403,12 +404,15 @@ EXCLUDE = re.compile(
     r"vice president|vp|chief|svp|evp|counsel|accountant|marketing|"
     r"solutions consultant|sales consultant|support)\b", re.I)
 
+OPS = "Deal Desk / Enablement / Biz Ops"
 CATEGORIES = [
-    # (label, regex, base points)
-    ("Deal Desk / GTM Ops", r"deal desk|revenue operations|rev ?ops|sales operations|sales ops|"
-                           r"gtm (operations|ops|strategy|strategy & operations)|go[- ]to[- ]market (operations|strategy)|"
-                           r"business operations|biz ?ops|strategy (&|and) operations|enablement|"
-                           r"field productivity|commercial operations|sales strategy", 50),
+    # (label, regex, base points); first match wins
+    (OPS, r"deal desk|enablement|field productivity", 50),
+    ("GTM Strategy & Ops", r"\b(gtm|go[- ]to[- ]market)\b.*\b(operations|ops|strategy|planning)\b|"
+                           r"\b(sales|revenue|commercial|field) (strategy|planning)\b|"
+                           r"(?<!post )(?<!post-)\b(sales|revenue|commercial) (operations|ops)\b|\brev ?ops\b", 50),
+    (OPS, r"sales operations|sales ops|business operations|biz ?ops|strategy (&|and) operations|"
+          r"commercial operations", 50),
     ("Partnerships / BD", r"partner|alliance|channel|business development|\bbd\b", 50),
     ("Founding / SMB AE", r"founding|\bsmb\b|small business|startup|emerging", 50),
     ("Mid-Market AE", r"mid[- ]?market|commercial", 50),
@@ -423,12 +427,12 @@ def categorize(title):
     if EXCLUDE.search(t):
         return None, 0
     # Ops and partnerships roles don't need "account executive" in the title.
-    for label, rx, pts in CATEGORIES[:2]:
+    for label, rx, pts in CATEGORIES[:4]:
         if re.search(rx, t):
             return label, pts
     if not AE.search(t):
         return None, 0
-    for label, rx, pts in CATEGORIES[2:]:
+    for label, rx, pts in CATEGORIES[4:]:
         if re.search(rx, t):
             return label, pts
     if re.search(r"account manager|upsell|expansion", t):
